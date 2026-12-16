@@ -23,6 +23,7 @@
  * the network search, or an exact symbol.
  */
 import type { SymbolMatch } from './symbolSearch';
+import snapshotUniverse from '../data/snapshotUniverse.json';
 
 interface UniverseEntry extends SymbolMatch {
   /** Extra spellings that should find this entry: short forms, former names,
@@ -83,7 +84,7 @@ export const LOCAL_UNIVERSE: UniverseEntry[] = [
   { symbol: 'DBK.DE', name: 'Deutsche Bank AG', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR' },
   { symbol: 'IFX.DE', name: 'Infineon Technologies AG', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR' },
   { symbol: 'ADS.DE', name: 'adidas AG', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR' },
-  { symbol: 'DPW.DE', name: 'DHL Group', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR', aliases: ['deutsche post', 'dhl'] },
+  { symbol: 'DHL.DE', name: 'DHL Group', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR', aliases: ['deutsche post', 'dpw'] },
   { symbol: 'RWE.DE', name: 'RWE AG', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR' },
   { symbol: 'EOAN.DE', name: 'E.ON SE', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR', aliases: ['eon'] },
   { symbol: 'HEI.DE', name: 'Heidelberg Materials AG', exchange: 'XETRA', quoteType: 'EQUITY', currency: 'EUR' },
@@ -124,7 +125,7 @@ export const LOCAL_UNIVERSE: UniverseEntry[] = [
 
   // ---- Switzerland -------------------------------------------------------
   { symbol: 'NESN.SW', name: 'Nestle SA', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF', aliases: ['nestle'] },
-  { symbol: 'ROG.SW', name: 'Roche Holding AG', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF' },
+  { symbol: 'ROP.SW', name: 'Roche Holding AG', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF', aliases: ['rog', 'roche'] },
   { symbol: 'NOVN.SW', name: 'Novartis AG', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF' },
   { symbol: 'UBSG.SW', name: 'UBS Group AG', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF' },
   { symbol: 'ZURN.SW', name: 'Zurich Insurance Group', exchange: 'SIX', quoteType: 'EQUITY', currency: 'CHF' },
@@ -242,8 +243,39 @@ function normalize(s: string): string {
     .trim();
 }
 
-/** Pre-normalised haystacks, built once. */
-const INDEX = LOCAL_UNIVERSE.map((e) => ({
+/**
+ * The symbols the daily snapshot covers (about 1,800, see
+ * scripts/refresh_universe.py), as search rows. The hand-kept list above stays
+ * first: its names are cleaned up and it carries aliases, so on an equal
+ * match its row wins over a snapshot row. A snapshot row only adds a symbol
+ * the hand-kept list does not have.
+ */
+const SNAPSHOT_ROWS: UniverseEntry[] = (() => {
+  const known = new Set(LOCAL_UNIVERSE.map((e) => e.symbol));
+  return (snapshotUniverse.rows as string[][])
+    .filter(([symbol]) => !known.has(symbol))
+    .map(([symbol, name, exchange, quoteType, currency]) => ({
+      symbol,
+      name,
+      exchange,
+      quoteType: quoteType as SymbolMatch['quoteType'],
+      currency,
+    }));
+})();
+
+/** Every symbol the app knows offline: the hand-kept list, then the snapshot
+ * universe. */
+export const OFFLINE_SYMBOL_COUNT = LOCAL_UNIVERSE.length + SNAPSHOT_ROWS.length;
+
+/** Pre-normalised haystacks, built once. `extra` is 0 for a hand-kept row and
+ * 1.5 for a snapshot row. A hand-kept alias (score 1) then beats an exact
+ * symbol root from the snapshot (score 0 + 1.5): "spx" means the S&P 500, not
+ * Spirax's SPX.L. A snapshot root match still beats a hand-kept prefix match. */
+const INDEX = [
+  ...LOCAL_UNIVERSE.map((e) => ({ e, extra: 0 })),
+  ...SNAPSHOT_ROWS.map((e) => ({ e, extra: 1.5 })),
+].map(({ e, extra }) => ({
+  extra,
   entry: e,
   symbol: normalize(e.symbol),
   /** Symbol without its exchange suffix, so "rhm" finds "RHM.DE". */
@@ -275,7 +307,7 @@ export function searchLocalUniverse(query: string, limit = 8): SymbolMatch[] {
     else if (row.aliases.some((a) => a.startsWith(q))) score = 4;
     else if (row.words.some((w) => w.startsWith(q))) score = 5;
     else if (row.name.includes(q)) score = 6;
-    if (score < Infinity) scored.push({ score, entry: stripAliases(row.entry) });
+    if (score < Infinity) scored.push({ score: score + row.extra, entry: stripAliases(row.entry) });
   }
 
   scored.sort((a, b) => a.score - b.score || a.entry.symbol.localeCompare(b.entry.symbol));

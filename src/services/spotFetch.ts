@@ -1,5 +1,6 @@
 import { normalizeQuoteCurrency, toStooqSymbol } from './symbols';
 import { buildYahooChartUrl } from './yahooChart';
+import { snapshotChart, snapshotLabel } from './snapshot';
 
 interface SpotFetchResult {
   spot: number;
@@ -119,7 +120,7 @@ export async function fetchTextWithCorsFallback(
   isValid: (text: string) => boolean = () => true,
   hedgeMs = DEFAULT_HEDGE_MS,
 ): Promise<{ text: string; proxied: boolean }> {
-  const targets: (((u: string) => string) | null)[] = [null, ...PROXIES];
+  const targets: (((u: string) => string) | null)[] = relayRoutesEnabled ? [null, ...PROXIES] : [null];
   const origin = originOf(url);
   const preferred = preferredRoute.get(origin) ?? 0;
   // Preferred route first, then the rest in their declared order.
@@ -193,6 +194,20 @@ export async function fetchTextWithCorsFallback(
 
     startNext();
   });
+}
+
+/**
+ * Whether the public CORS relays join the race. Always true in a browser.
+ *
+ * The snapshot job (scripts/snapshot.ts) runs the same fetch code on a server,
+ * where CORS does not apply and the direct route is the only honest one. A
+ * relay there adds a third party between the job and the source for no gain,
+ * and a relay's error page could win the race. So the job turns relays off.
+ */
+let relayRoutesEnabled = true;
+
+export function setRelayRoutesEnabled(enabled: boolean): void {
+  relayRoutesEnabled = enabled;
 }
 
 /** Clears the remembered routes. Tests only. */
@@ -282,9 +297,57 @@ function parseStooqCsv(csv: string): { close: number; date: string } {
   return { close, date: `${date}T${time}` };
 }
 
+/** The result of `fetchYahooChart`: the payload text and where it came from. */
+export interface ChartFetchResult {
+  text: string;
+  /** True when a public CORS relay carried the live request. */
+  proxied: boolean;
+  /** Set when the daily snapshot served the payload: the date of its last bar. */
+  snapshotAsOf?: string;
+  /** False when the snapshot entry was stale and the live route failed. */
+  snapshotFresh?: boolean;
+}
+
+/**
+ * Daily bars for a Yahoo-style symbol, from the daily snapshot or from Yahoo.
+ * Every Yahoo chart consumer in the app calls this function, so the order of
+ * sources lives in one place:
+ *
+ *  1. A FRESH snapshot entry. Same origin, no relay, so it does not fail
+ *     with the relays. End-of-day data, which is what every consumer except a
+ *     spot display wants anyway.
+ *  2. The live chart endpoint, through `fetchTextWithCorsFallback`.
+ *  3. A STALE snapshot entry, labelled as stale, when the live route fails.
+ *     Old data with its date shown beats an empty field.
+ *
+ * A symbol outside the snapshot universe goes straight to step 2.
+ */
+export async function fetchYahooChart(
+  symbol: string,
+  range: string,
+  opts?: { events?: string },
+): Promise<ChartFetchResult> {
+  const snap = await snapshotChart(symbol, range);
+  if (snap?.fresh) return { text: snap.text, proxied: false, snapshotAsOf: snap.asOf, snapshotFresh: true };
+  try {
+    return await fetchTextWithCorsFallback(buildYahooChartUrl(symbol, range, opts), 8000, (t) =>
+      t.trimStart().startsWith('{'),
+    );
+  } catch (e) {
+    if (snap) return { text: snap.text, proxied: false, snapshotAsOf: snap.asOf, snapshotFresh: false };
+    throw e;
+  }
+}
+
+/** The source label for a chart fetch: snapshot date, relay, or plain. */
+export function chartSourceLabel(base: string, r: ChartFetchResult): string {
+  if (r.snapshotAsOf) return snapshotLabel(base, r.snapshotAsOf, r.snapshotFresh !== false);
+  return r.proxied ? `${base} (proxied)` : base;
+}
+
 async function fetchSpotYahoo(symbol: string): Promise<SpotFetchResult> {
-  const url = buildYahooChartUrl(symbol, '1d');
-  const { text, proxied } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{'));
+  const fetched = await fetchYahooChart(symbol, '1d');
+  const { text } = fetched;
   const parsed = JSON.parse(text) as {
     chart?: {
       result?: { meta?: { regularMarketPrice?: number; currency?: string; regularMarketTime?: number } }[];
@@ -301,7 +364,7 @@ async function fetchSpotYahoo(symbol: string): Promise<SpotFetchResult> {
   return {
     spot: meta.regularMarketPrice / priceDivisor,
     asOf: meta.regularMarketTime ? new Date(meta.regularMarketTime * 1000).toISOString() : '',
-    source: proxied ? 'yahoo (proxied)' : 'yahoo',
+    source: chartSourceLabel('yahoo', fetched),
     currency,
   };
 }

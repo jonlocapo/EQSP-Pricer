@@ -64,6 +64,15 @@ Two caches carry the interactive feel, and both key on what actually matters:
   the monitoring-mode requirements, never on barrier *levels*, so a
   barrier solve still hits it.
 
+## Market data
+
+Every Yahoo chart request goes through `fetchYahooChart` (`src/services/spotFetch.ts`),
+and every rate through `fetchRefRate` / `fetchRateCurve`. Each reads the daily
+snapshot first (`src/services/snapshot.ts`), then the live source. Do not add a
+call site that builds a Yahoo chart URL itself: it would skip the snapshot and
+depend on the CORS relays again. The snapshot is off in tests and in the
+snapshot job, so a mocked `fetch` sees only the requests it expects.
+
 ## Model scope
 
 Prices are at-inception fair values. All payoffs use relative performance

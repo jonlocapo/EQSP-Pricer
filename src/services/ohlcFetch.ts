@@ -11,9 +11,9 @@
  * the open/high/low fields the chart endpoint already returns alongside
  * close but that nothing in the app reads yet.
  */
-import { fetchTextWithCorsFallback } from './spotFetch';
+import { fetchYahooChart, type ChartFetchResult } from './spotFetch';
 import type { Bar } from '../model/volEstimators';
-import { buildYahooChartUrl, parseYahooChartFields } from './yahooChart';
+import { parseYahooChartFields } from './yahooChart';
 
 /** About 2 years of daily bars: a GJR-GARCH(1,1) fit needs enough return
  * observations to separate the ARCH and GARCH effects from noise (see
@@ -68,6 +68,8 @@ interface DailyChart {
    * fetching twice spent a request for nothing, which matters because Yahoo
    * rate-limits per IP and one Fetch press already makes several calls. */
   payload: unknown;
+  /** Where the payload came from, for the source label (see `chartSourceLabel`). */
+  fetched: ChartFetchResult;
 }
 
 /**
@@ -75,17 +77,16 @@ interface DailyChart {
  * history for this symbol. Prefer this over calling the endpoint again.
  */
 export async function fetchDailyChart(yahooSymbol: string): Promise<DailyChart> {
-  const url = buildYahooChartUrl(yahooSymbol, RANGE, { events: 'div' });
-  let text: string;
+  let fetched: ChartFetchResult;
   try {
-    ({ text } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{')));
+    fetched = await fetchYahooChart(yahooSymbol, RANGE, { events: 'div' });
   } catch (e) {
     throw new Error(`Daily OHLC bars unavailable for "${yahooSymbol}": ${e instanceof Error ? e.message : 'fetch failed'}`);
   }
-  const payload = JSON.parse(text);
+  const payload = JSON.parse(fetched.text);
   const bars = barsFromYahooChart(payload);
   if (bars.length === 0) throw new Error(`No OHLC bars returned for "${yahooSymbol}"`);
-  return { bars, payload };
+  return { bars, payload, fetched };
 }
 
 /**
@@ -94,7 +95,7 @@ export async function fetchDailyChart(yahooSymbol: string): Promise<DailyChart> 
  * adjusted close does — FEZ reinvests the EURO STOXX 50 dividends it
  * collects. See `trackingIndexDivYield`.
  */
-const TRACKING_ETFS: Record<string, string> = {
+export const TRACKING_ETFS: Record<string, string> = {
   '^STOXX50E': 'FEZ', // SPDR EURO STOXX 50
   '^GSPC': 'SPY', // SPDR S&P 500
   '^IXIC': 'QQQ', // Invesco NASDAQ 100

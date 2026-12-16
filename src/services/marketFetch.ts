@@ -10,11 +10,12 @@
  *    source; the user types their rate. See `REF_RATE_CCYS`.
  * Everything here is a suggestion. Manual override always wins.
  */
-import { fetchTextWithCorsFallback } from './spotFetch';
+import { chartSourceLabel, fetchTextWithCorsFallback, fetchYahooChart } from './spotFetch';
+import { snapshotLabel, snapshotRateCurve, snapshotRefRate } from './snapshot';
 import { dailyReturnMoments, realizedTermStructure } from '../model/realizedSurface';
 import { toStooqSymbol } from './symbols';
 import { fetchDailyChart } from './ohlcFetch';
-import { buildYahooChartUrl, parseYahooChartFields } from './yahooChart';
+import { parseYahooChartFields } from './yahooChart';
 
 /** Stooq serves an HTML bot-challenge with HTTP 200 to some IPs. Treat any
  * non-CSV body as a failed attempt, so the proxy fallback kicks in. */
@@ -28,7 +29,7 @@ function looksLikeCsv(text: string): boolean {
 
 /**
  * Accepts only the ECB's csvdata shape, which every ECB parser here reads by
- * column name (see `parseEcbLatest` and `fetchRefRate`'s EUR branch).
+ * column name (see `parseEcbCurve` and `fetchRefRateLive`'s EUR branch).
  *
  * WHY A VALIDATOR AT ALL: this predicate runs inside the hedged race in
  * `fetchTextWithCorsFallback`, so it decides which route WINS. A route left
@@ -101,11 +102,10 @@ export function closesFromYahooChart(json: unknown): number[] {
 }
 
 async function fetchHistVolYahoo(symbol: string): Promise<HistVolResult> {
-  const url = buildYahooChartUrl(symbol, '1y');
-  const { text, proxied } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{'));
-  const closes = closesFromYahooChart(JSON.parse(text));
+  const fetched = await fetchYahooChart(symbol, '1y');
+  const closes = closesFromYahooChart(JSON.parse(fetched.text));
   const { vol, days } = annualizedVolFromCloses(closes);
-  return { vol, days, source: proxied ? 'yahoo 1Y hist (proxied)' : 'yahoo 1Y hist' };
+  return { vol, days, source: chartSourceLabel('yahoo 1Y hist', fetched) };
 }
 
 async function fetchHistVolStooq(symbol: string): Promise<HistVolResult> {
@@ -145,14 +145,14 @@ export async function fetchHistVol(symbol: string): Promise<HistVolResult> {
   }
 }
 
-interface RefRateResult {
+export interface RefRateResult {
   /** Rate, decimal. */
   rate: number;
   asOf: string;
   source: string;
 }
 
-interface RateCurveResult {
+export interface RateCurveResult {
   /** Zero-coupon rates, ascending by tYears. At least two points. */
   curve: { tYears: number; rate: number }[];
   asOf: string;
@@ -309,7 +309,41 @@ export function parseBocCorra(text: string): { asOf: string; ratePercent: number
  */
 export const REF_RATE_CCYS = ['EUR', 'USD', 'GBP', 'CHF', 'JPY', 'HKD', 'CAD'] as const;
 
+/**
+ * The overnight fixing for `currency`: from the daily snapshot when its entry
+ * is fresh, else live, else from a stale snapshot entry, labelled as stale.
+ * Same order as `fetchYahooChart`, for the same reason: the snapshot is
+ * same-origin, so it does not fail when the CORS relays fail.
+ */
 export async function fetchRefRate(currency: string): Promise<RefRateResult> {
+  return withSnapshot(await snapshotRefRate(currency), () => fetchRefRateLive(currency));
+}
+
+/** The zero curve for `currency`, in the same order as `fetchRefRate`. */
+export async function fetchRateCurve(currency: string): Promise<RateCurveResult> {
+  return withSnapshot(await snapshotRateCurve(currency), () => fetchRateCurveLive(currency));
+}
+
+async function withSnapshot<T extends { asOf: string; source: string }>(
+  snap: { value: T; fresh: boolean } | undefined,
+  live: () => Promise<T>,
+): Promise<T> {
+  const fromSnap = (s: { value: T; fresh: boolean }): T => ({
+    ...s.value,
+    source: snapshotLabel(s.value.source, s.value.asOf, s.fresh),
+  });
+  if (snap?.fresh) return fromSnap(snap);
+  try {
+    return await live();
+  } catch (e) {
+    if (snap) return fromSnap(snap);
+    throw e;
+  }
+}
+
+/** The overnight fixing straight from its official source, with no snapshot.
+ * The snapshot job calls this function to fill the snapshot. */
+export async function fetchRefRateLive(currency: string): Promise<RefRateResult> {
   if (currency === 'EUR') {
     const { text, proxied } = await fetchTextWithCorsFallback(ESTR_URL, 8000, isEcbCsv);
     const lines = text.trim().split('\n');
@@ -376,9 +410,16 @@ const RATE_CURVE_SOURCES: Record<
 > = {
   EUR: {
     kind: 'ecb',
-    // ECB euro-area zero-coupon yield curve (4F = government-guaranteed
-    // AAA), the natural continuation of the €STR fixing the flat path uses.
-    keys: ['ZR_3M', 'ZR_1Y', 'ZR_2Y', 'ZR_5Y'],
+    // ECB euro-area yield curve, AAA-rated central government bonds (G_N_A),
+    // Svensson model (4F). SR_ is the series of SPOT (zero-coupon) rates, so
+    // no bootstrap is needed. The natural continuation of the €STR fixing the
+    // flat path uses.
+    //
+    // FIXED: the keys used to read ZR_3M etc. The ECB has no ZR_ series, and
+    // the request path also had a dot where the API needs a slash (see the URL
+    // in `fetchRateCurveLive`). Every EUR curve request answered HTTP 400, so
+    // every EUR note priced on the flat €STR fixing.
+    keys: ['SR_3M', 'SR_1Y', 'SR_2Y', 'SR_5Y'],
     tenorsYears: [0.25, 1, 2, 5],
   },
   USD: {
@@ -391,59 +432,111 @@ const RATE_CURVE_SOURCES: Record<
   },
 };
 
-/** Parses one ECB SDW CSV body into the latest (asOf, ratePercent) pair.
- * SDW csvdata rows are `TIME_PERIOD,OBS_VALUE`. */
-function parseEcbLatest(text: string): { asOf: string; ratePercent: number } {
+/** Currencies with a keyless multi-tenor zero-curve source. */
+export const RATE_CURVE_CCYS = Object.keys(RATE_CURVE_SOURCES);
+
+/**
+ * Parses an ECB csvdata body that holds SEVERAL yield-curve series into the
+ * latest (asOf, percent) pair per series. The series name sits in the
+ * `DATA_TYPE_FM` column (SR_3M, SR_1Y, ...). The parser reads every column by
+ * name, so a change in column order cannot shift a value into the wrong field.
+ */
+export function parseEcbCurve(text: string): Map<string, { asOf: string; ratePercent: number }> {
   const lines = text.trim().split('\n');
   if (lines.length < 2) throw new Error('empty ECB response');
   const header = lines[0].split(',');
   const obsIdx = header.indexOf('OBS_VALUE');
   const timeIdx = header.indexOf('TIME_PERIOD');
-  if (obsIdx < 0 || timeIdx < 0) throw new Error('unexpected ECB CSV shape');
-  const row = lines[lines.length - 1].split(',');
-  const value = Number(row[obsIdx]);
-  if (!Number.isFinite(value)) throw new Error('no numeric observation in ECB response');
-  return { asOf: row[timeIdx], ratePercent: value };
-}
-
-/**
- * Bootstraps annual-par yields to continuously-compounded zero rates.
- *
- * A par yield c(T) is the coupon that prices a bond at par; it is NOT the
- * zero rate at T unless the curve is flat. With annual coupons, the zero
- * rate z(T) solves
- *
- *   sum_{j=1}^{T} c(T) * exp(-z(j) * j) + exp(-z(T) * T) = 1
- *
- * which this function walks out in maturity order, reusing the already-
- * known earlier zeros. Non-integer tenors (3M) bootstrap from the
- * short zero directly, an approximation that keeps the code simple and the
- * direction honest: on an upward curve the par yield UNDERSTATES the zero
- * rate, and the bootstrap restores most of the difference.
- */
-function parToZero(par: { tYears: number; rate: number }[]): { tYears: number; rate: number }[] {
-  const out: { tYears: number; rate: number }[] = [];
-  for (const p of par) {
-    if (p.tYears <= 1) {
-      // No coupon period inside the horizon (3M) or exactly one annual
-      // coupon (1Y). For T <= 1: exp(z*T) = 1 + c*T, so the zero rate is
-      // z = ln(1 + c*T)/T, which is ln(1+c) at T = 1 — consistent.
-      out.push({ tYears: p.tYears, rate: Math.log(1 + p.rate * p.tYears) / p.tYears });
-      continue;
+  const seriesIdx = header.indexOf('DATA_TYPE_FM');
+  if (obsIdx < 0 || timeIdx < 0 || seriesIdx < 0) throw new Error('unexpected ECB CSV shape');
+  const out = new Map<string, { asOf: string; ratePercent: number }>();
+  for (const line of lines.slice(1)) {
+    const row = line.split(',');
+    const value = Number(row[obsIdx]);
+    const prior = out.get(row[seriesIdx]);
+    // Keep the latest observation per series, whatever the row order.
+    if (Number.isFinite(value) && (!prior || row[timeIdx] >= prior.asOf)) {
+      out.set(row[seriesIdx], { asOf: row[timeIdx], ratePercent: value });
     }
-    const T = p.tYears;
-    const c = p.rate;
-    let sumPv = 0;
-    for (const prev of out) {
-      const j = prev.tYears;
-      if (j >= T) break;
-      sumPv += c * Math.exp(-prev.rate * j);
-    }
-    const z = -Math.log((1 - sumPv) / (1 + c)) / T;
-    out.push({ tYears: T, rate: z });
   }
   return out;
 }
+
+/** Linear interpolation of a zero rate in maturity, flat beyond both ends.
+ * `pts` is ascending in `tYears`. */
+function interpZero(pts: { tYears: number; rate: number }[], t: number): number {
+  if (t <= pts[0].tYears) return pts[0].rate;
+  for (let i = 1; i < pts.length; i++) {
+    if (t <= pts[i].tYears) {
+      const a = pts[i - 1];
+      const b = pts[i];
+      return a.rate + ((b.rate - a.rate) * (t - a.tYears)) / (b.tYears - a.tYears);
+    }
+  }
+  return pts[pts.length - 1].rate;
+}
+
+/**
+ * Bootstraps Treasury constant-maturity par yields to continuously
+ * compounded zero rates.
+ *
+ * A CMT yield is a bond-equivalent par yield: the coupon c(T), paid
+ * SEMI-ANNUALLY as c/2, that prices a T-year bond at par. The zero rate z(T)
+ * therefore solves
+ *
+ *   sum_{k=1}^{2T} (c/2) * exp(-z(k/2) * k/2) + exp(-z(T) * T) = 1
+ *
+ * The coupon dates between two quoted tenors (years 3 and 4, between the 2Y
+ * and the 5Y quote) have no quote of their own. The function interpolates
+ * their zero rates linearly between the last solved tenor and the candidate
+ * z(T), and finds z(T) by bisection. The bond price falls as z(T) rises, so
+ * the root is unique.
+ *
+ * A tenor of six months or less pays no coupon before maturity, so its zero
+ * rate follows directly: exp(z*T) = 1 + c*T.
+ *
+ * FIXED: the previous version counted every EARLIER QUOTE as a coupon date
+ * and nothing else. The 2Y solve paid a coupon at 3M, which does not exist,
+ * and the 5Y solve skipped the coupons at years 3 and 4. On the 2026-12-14
+ * curve (par 3M 4.39%, 1Y 4.69%, 2Y 4.72%, 5Y 4.70%, nearly flat) it
+ * printed a 2Y zero of 7.12% and a 5Y zero of 3.75%. This function gives
+ * 4.67% and 4.65%. A flat par curve must give a flat zero curve, and the old
+ * code did not.
+ */
+export function parToZero(par: { tYears: number; rate: number }[]): { tYears: number; rate: number }[] {
+  const out: { tYears: number; rate: number }[] = [];
+  for (const { tYears: T, rate: c } of par) {
+    if (T <= 0.5) {
+      out.push({ tYears: T, rate: Math.log(1 + c * T) / T });
+      continue;
+    }
+    const price = (z: number): number => {
+      const pts = [...out, { tYears: T, rate: z }];
+      let pv = 0;
+      for (let k = 1; k * 0.5 < T - 1e-9; k++) {
+        const t = k * 0.5;
+        pv += (c / 2) * Math.exp(-interpZero(pts, t) * t);
+      }
+      return pv + (1 + c / 2) * Math.exp(-z * T);
+    };
+    let lo = -0.2;
+    let hi = 0.5;
+    for (let i = 0; i < 200 && hi - lo > 1e-14; i++) {
+      const mid = 0.5 * (lo + hi);
+      if (price(mid) > 1) lo = mid;
+      else hi = mid;
+    }
+    out.push({ tYears: T, rate: 0.5 * (lo + hi) });
+  }
+  return out;
+}
+
+/** The ECB answers a cold yield-curve query in up to about 20 seconds, while
+ * it builds the response, and a warm one in under a second. The daily
+ * snapshot job takes the cold hit. A browser that reaches this request has
+ * already found no fresh snapshot entry, so it waits longer than it would for
+ * an interactive source. */
+const ECB_CURVE_TIMEOUT_MS = 25_000;
 
 /**
  * A zero-coupon rate curve at 3M/1Y/2Y/5Y for the note currency, from
@@ -457,7 +550,7 @@ function parToZero(par: { tYears: number; rate: number }[]): { tYears: number; r
  * a bad observation must not print a nonsense curve into the engine.
  * Throws for currencies with no curve source; callers fall back to flat.
  */
-export async function fetchRateCurve(currency: string): Promise<RateCurveResult> {
+export async function fetchRateCurveLive(currency: string): Promise<RateCurveResult> {
   const src = RATE_CURVE_SOURCES[currency];
   if (!src) {
     throw new Error(`No open rate-curve source for ${currency}. Rates stay flat.`);
@@ -465,15 +558,22 @@ export async function fetchRateCurve(currency: string): Promise<RateCurveResult>
   const clamp = (r: number) => Math.min(0.15, Math.max(-0.05, r));
   let asOf = '';
   if (src.kind === 'ecb') {
-    const points = await Promise.all(
-      src.keys.map(async (key, i) => {
-        const url = `https://data-api.ecb.europa.eu/service/data/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.${key}?lastNObservations=1&format=csvdata`;
-        const { text } = await fetchTextWithCorsFallback(url, 8000, isEcbCsv);
-        const { asOf: a, ratePercent } = parseEcbLatest(text);
-        asOf = a;
-        return { tYears: src.tenorsYears[i], rate: clamp(ratePercent / 100) };
-      }),
-    );
+    // ONE request for every tenor. The ECB data API path is `{flow}/{key}`:
+    // the flow `YC`, a slash, then the series key. A dot after `YC` is a 400.
+    // `+` joins several values of the last key dimension, so the four
+    // tenors arrive in one response instead of four, and one slow answer
+    // cannot fail the curve three times out of four.
+    const url =
+      'https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.' +
+      `${src.keys.join('+')}?lastNObservations=1&format=csvdata`;
+    const { text } = await fetchTextWithCorsFallback(url, ECB_CURVE_TIMEOUT_MS, isEcbCsv);
+    const bySeries = parseEcbCurve(text);
+    const points = src.keys.map((key, i) => {
+      const obs = bySeries.get(key);
+      if (!obs) throw new Error(`ECB response has no ${key}`);
+      if (obs.asOf > asOf) asOf = obs.asOf;
+      return { tYears: src.tenorsYears[i], rate: clamp(obs.ratePercent / 100) };
+    });
     return { curve: points, asOf, source: 'ECB zero curve' };
   }
   // USD: FRED constant-maturity par yields, bootstrapped to zeros.
@@ -497,10 +597,9 @@ export async function fetchRateCurve(currency: string): Promise<RateCurveResult>
  * `{BASE}{QUOTE}=X`.
  */
 async function fetchDailyCloses(yahooSymbol: string): Promise<DatedClose[]> {
-  const url = buildYahooChartUrl(yahooSymbol, '1y');
   let text: string;
   try {
-    ({ text } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{')));
+    ({ text } = await fetchYahooChart(yahooSymbol, '1y'));
   } catch (e) {
     throw new Error(`Daily closes unavailable for "${yahooSymbol}": ${e instanceof Error ? e.message : 'fetch failed'}`);
   }
@@ -796,7 +895,7 @@ interface RealizedStatsResult {
 }
 
 export async function fetchRealizedStats(yahooSymbol: string): Promise<RealizedStatsResult> {
-  const { bars, payload } = await fetchDailyChart(yahooSymbol);
+  const { bars, payload, fetched } = await fetchDailyChart(yahooSymbol);
   const px = bars.map((b) => b.close);
   if (px.length < 30) {
     throw new Error(`Only ${px.length} closes for "${yahooSymbol}", not enough for a vol estimate`);
@@ -815,7 +914,7 @@ export async function fetchRealizedStats(yahooSymbol: string): Promise<RealizedS
     excessKurtDaily,
     vol: terms[terms.length - 1].vol,
     days: logReturns.length,
-    source: 'yahoo close-to-close realized',
+    source: chartSourceLabel('yahoo close-to-close realized', fetched),
     payload,
   };
 }

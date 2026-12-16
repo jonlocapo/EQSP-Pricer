@@ -11,9 +11,8 @@
  * The index PRINTS in vol points (for example 17.92), so callers divide by
  * 100 to get the decimal the rest of the app uses (0.1792).
  */
-import { fetchTextWithCorsFallback } from './spotFetch';
+import { chartSourceLabel, fetchYahooChart } from './spotFetch';
 import { closesWithDatesFromYahooChart } from './marketFetch';
-import { buildYahooChartUrl } from './yahooChart';
 
 /**
  * Maps a Yahoo-style underlying symbol to its listed volatility index. Only
@@ -21,7 +20,7 @@ import { buildYahooChartUrl } from './yahooChart';
  * a name that does not have one; the pipeline degrades to a market-wide ratio
  * instead (see volPipeline.ts).
  */
-const VOL_INDEX_BY_UNDERLYING: Record<string, string> = {
+export const VOL_INDEX_BY_UNDERLYING: Record<string, string> = {
   '^GSPC': '^VIX',
   '^SPX': '^VIX',
   SPY: '^VIX',
@@ -57,9 +56,8 @@ interface VolIndexLevel {
 export async function fetchVolIndexLevel(symbol: string): Promise<VolIndexLevel> {
   const sym = symbol.trim();
   if (!sym) throw new Error('No vol-index symbol given');
-  const url = buildYahooChartUrl(sym, '5d');
-  const { text, proxied } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{'));
-  const closes = closesWithDatesFromYahooChart(JSON.parse(text));
+  const fetched = await fetchYahooChart(sym, '5d');
+  const closes = closesWithDatesFromYahooChart(JSON.parse(fetched.text));
   if (closes.length === 0) throw new Error(`No level returned for vol index "${sym}"`);
   const last = closes[closes.length - 1];
   if (!(last.close > 0)) throw new Error(`Vol index "${sym}" returned a non-positive level`);
@@ -67,6 +65,6 @@ export async function fetchVolIndexLevel(symbol: string): Promise<VolIndexLevel>
     symbol: sym,
     vol: last.close / 100,
     asOf: new Date(last.t * 1000).toISOString(),
-    source: proxied ? `yahoo ${sym} (proxied)` : `yahoo ${sym}`,
+    source: chartSourceLabel(`yahoo ${sym}`, fetched),
   };
 }
