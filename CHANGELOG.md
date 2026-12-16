@@ -8,6 +8,38 @@ code is running.
 The minor number moves on a release, and the patch number on a fix that does not
 change pricing. A change that moves a price is never a patch.
 
+## 1.1.0
+
+Market data that loads. Spot, volatility, dividends, correlations, FX and rates
+now come from a daily snapshot that ships with the site, so they no longer
+depend on free CORS relays. Two rate-curve bugs are fixed, and both move
+prices.
+
+- Daily market-data snapshot. A scheduled GitHub Actions job fetches two years
+  of daily bars for about 1,840 underlyings, every FX cross between two note
+  currencies, every overnight fixing and the EUR and USD zero curves,
+  server-side, and publishes them as static JSON beside the app. The app reads
+  a fresh snapshot entry first, then the live source, then a stale entry,
+  labelled as stale. Measured with every external host blocked: a full fetch
+  for Rheinmetall (spot, vol, skew, dividend, €STR, EUR curve) completed in
+  200 ms.
+- Offline search covers the whole snapshot list, not only the 170 hand-kept
+  names, so "Novo Nordisk" finds NOVO-B.CO with no network.
+- Fixed, moves EUR prices: the EUR zero curve never loaded. The request had
+  `YC.` where the ECB API needs `YC/`, and it asked for `ZR_` series, which do
+  not exist (the spot rates are `SR_`). Every request answered HTTP 400, and
+  every EUR note priced on the flat €STR fixing. On 2026-12-15 the curve reads
+  2.79% at 3M, 2.93% at 1Y, 2.92% at 2Y and 2.91% at 5Y, against €STR at
+  2.44%. The four tenors now arrive in one request.
+- Fixed, moves USD prices: the Treasury par-to-zero bootstrap paid a coupon at
+  every earlier quote (so at 3M) and skipped the coupon dates between quotes
+  (years 3 and 4). On the 2026-12-14 curve, nearly flat at 4.39% to 4.72%, it
+  printed a 2Y zero of 7.12% and a 5Y zero of 3.75%. The bootstrap now uses
+  semi-annual coupons, as Treasury CMT yields are quoted, and reprices every
+  input bond to par. It gives 4.67% and 4.65%.
+- Fixed: two hand-kept symbols that Yahoo no longer lists. DPW.DE is DHL.DE
+  since the 2023 rename, and Roche's SMI line is ROP.SW. Both failed every fetch.
+
 ## 1.0.0
 
 The first version fit to quote from. The volatility model is built from price

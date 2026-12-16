@@ -16,10 +16,10 @@
  *    is the gap between the two indices. This is why the map below exists and
  *    why an index with no known counterpart reports that rather than guessing.
  */
-import { fetchTextWithCorsFallback } from './spotFetch';
+import { fetchYahooChart } from './spotFetch';
 import { realizedDivYield, type RealizedDivYieldResult } from '../model/divYield';
 import { isIndexSymbol } from './symbols';
-import { buildYahooChartUrl, parseYahooChartFields } from './yahooChart';
+import { parseYahooChartFields } from './yahooChart';
 
 /** Two years of history: long enough to average over several dividend cycles,
  * short enough that a payout policy change does not dominate the answer. */
@@ -64,8 +64,7 @@ export function seriesFromYahooChart(json: unknown): ChartSeries {
 }
 
 async function fetchChart(symbol: string): Promise<unknown> {
-  const url = buildYahooChartUrl(symbol, RANGE, { events: 'div' });
-  const { text } = await fetchTextWithCorsFallback(url, 8000, (t) => t.trimStart().startsWith('{'));
+  const { text } = await fetchYahooChart(symbol, RANGE, { events: 'div' });
   return JSON.parse(text);
 }
 

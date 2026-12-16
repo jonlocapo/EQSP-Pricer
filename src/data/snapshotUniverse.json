@@ -1,0 +1,12879 @@
+{
+"generated": "2026-12-16",
+"note": "Written by scripts/refresh_universe.py. Every row is verified against Yahoo.",
+"columns": [
+"symbol",
+"name",
+"exchange",
+"quoteType",
+"currency"
+],
+"rows": [
+[
+"0001.HK",
+"CK Hutchison Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0002.HK",
+"CLP Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0003.HK",
+"The Hong Kong and China Gas Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0005.HK",
+"HSBC Holdings plc",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0006.HK",
+"Power Assets Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0012.HK",
+"Henderson Land Development Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0016.HK",
+"Sun Hung Kai Properties Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0027.HK",
+"Galaxy Entertainment Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0066.HK",
+"MTR Corporation Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0101.HK",
+"Hang Lung Properties Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0175.HK",
+"Geely Automobile Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0241.HK",
+"Alibaba Health Information Technology Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0267.HK",
+"CITIC Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0285.HK",
+"BYD Electronic (International) Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0288.HK",
+"WH Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0291.HK",
+"China Resources Beer (Holdings) Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0300.HK",
+"Midea Group Co., Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0316.HK",
+"Orient Overseas (International) Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0322.HK",
+"Tingyi (Cayman Islands) Holding Corp.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0386.HK",
+"China Petroleum & Chemical Corporation",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0388.HK",
+"Hong Kong Exchanges and Clearing Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0669.HK",
+"Techtronic Industries Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0688.HK",
+"China Overseas Land & Investment Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0700.HK",
+"Tencent Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0762.HK",
+"China Unicom (Hong Kong) Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0823.HK",
+"Link Real Estate Investment Trust",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0836.HK",
+"China Resources Power Holdings Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0857.HK",
+"PetroChina Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0868.HK",
+"Xinyi Glass Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0881.HK",
+"Zhongsheng Group Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0883.HK",
+"CNOOC Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0939.HK",
+"China Construction Bank Corporation",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0941.HK",
+"China Mobile Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0960.HK",
+"Longfor Group Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0968.HK",
+"Xinyi Solar Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0981.HK",
+"Semiconductor Manufacturing International Corporation",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"0992.HK",
+"Lenovo Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1024.HK",
+"Kuaishou Technology",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1038.HK",
+"CK Infrastructure Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1044.HK",
+"Hengan International Group Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1088.HK",
+"China Shenhua Energy Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1093.HK",
+"CSPC Pharmaceutical Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1099.HK",
+"Sinopharm Group Co. Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1109.HK",
+"China Resources Land Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1113.HK",
+"CK Asset Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1177.HK",
+"Sino Biopharmaceutical Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1209.HK",
+"China Resources Mixc Lifestyle Services Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1211.HK",
+"BYD Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1299.HK",
+"AIA Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1332.T",
+"Nissui Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1378.HK",
+"China Hongqiao Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1398.HK",
+"Industrial and Commercial Bank of China Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1605.T",
+"Inpex Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1721.T",
+"COMSYS Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1801.T",
+"Taisei Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1802.T",
+"Obayashi Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1803.T",
+"Shimizu Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1808.T",
+"HASEKO Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1810.HK",
+"Xiaomi Corporation",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1812.T",
+"Kajima Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1876.HK",
+"Budweiser Brewing Company APAC Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1925.T",
+"Daiwa House Industry Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1928.HK",
+"Sands China Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1928.T",
+"Sekisui House, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1929.HK",
+"Chow Tai Fook Jewellery Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"1963.T",
+"JGC Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"1997.HK",
+"Wharf Real Estate Investment Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2002.T",
+"Nisshin Seifun Group Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2015.HK",
+"Li Auto Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2020.HK",
+"ANTA Sports Products Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2057.HK",
+"ZTO Express (Cayman) Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2269.HK",
+"WuXi Biologics (Cayman) Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2269.T",
+"Meiji Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2282.T",
+"NH Foods Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2313.HK",
+"Shenzhou International Group Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2318.HK",
+"Ping An Insurance (Group) Company of China, Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2319.HK",
+"China Mengniu Dairy Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2331.HK",
+"Li Ning Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2359.HK",
+"WuXi AppTec Co., Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2382.HK",
+"Sunny Optical Technology (Group) Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2388.HK",
+"BOC Hong Kong (Holdings) Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2413.T",
+"M3, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2432.T",
+"DeNA Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2501.T",
+"Sapporo Breweries Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2502.T",
+"Asahi Group Holdings, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2503.T",
+"Kirin Holdings Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2618.HK",
+"JD Logistics, Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2628.HK",
+"China Life Insurance Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2688.HK",
+"ENN Energy Holdings Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2768.T",
+"Sojitz Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2801.T",
+"Kikkoman Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2802.T",
+"Ajinomoto Co., Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2871.T",
+"Nichirei Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"2899.HK",
+"Zijin Mining Group Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"2914.T",
+"Japan Tobacco Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3086.T",
+"J. Front Retailing Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3092.T",
+"ZOZO, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3099.T",
+"Isetan Mitsukoshi Holdings Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3289.T",
+"Tokyu Fudosan Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3382.T",
+"Seven & i Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3401.T",
+"Teijin Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3402.T",
+"Toray Industries, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3405.T",
+"Kuraray Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3407.T",
+"Asahi Kasei Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3436.T",
+"Sumco Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"360.AX",
+"Life360, Inc.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"3659.T",
+"NEXON Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3690.HK",
+"Meituan",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"3692.HK",
+"Hansoh Pharmaceutical Group Company Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"3697.T",
+"SHIFT Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3861.T",
+"Oji Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"3968.HK",
+"China Merchants Bank Co., Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"3988.HK",
+"Bank of China Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"3IN.L",
+"3i Infrastructure plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"4004.T",
+"Resonac Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4005.T",
+"Sumitomo Chemical Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4021.T",
+"Nissan Chemical Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4042.T",
+"Tosoh Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4043.T",
+"Tokuyama Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4061.T",
+"Denka Company Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4063.T",
+"Shin-Etsu Chemical Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4151.T",
+"Kyowa Kirin Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4183.T",
+"Mitsui Chemicals, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4188.T",
+"Mitsubishi Chemical Group Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4208.T",
+"UBE Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4307.T",
+"Nomura Research Institute, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4324.T",
+"Dentsu Group Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4385.T",
+"Mercari, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4452.T",
+"Kao Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4502.T",
+"Takeda Pharmaceutical Company Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4503.T",
+"Astellas Pharma Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4506.T",
+"Sumitomo Pharma Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4507.T",
+"Shionogi & Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4519.T",
+"Chugai Pharmaceutical Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4523.T",
+"Eisai Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4543.T",
+"Terumo Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4568.T",
+"Daiichi Sankyo Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4578.T",
+"Otsuka Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4661.T",
+"Oriental Land Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4689.T",
+"LY Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4704.T",
+"Trend Micro Incorporated",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4751.T",
+"CyberAgent, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4755.T",
+"Rakuten Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4901.T",
+"FUJIFILM Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4902.T",
+"Konica Minolta, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4911.T",
+"Shiseido Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"4DX.AX",
+"4DMedical Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"5019.T",
+"Idemitsu Kosan Co.,Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5020.T",
+"ENEOS Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5101.T",
+"The Yokohama Rubber Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5108.T",
+"Bridgestone Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5201.T",
+"AGC Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5214.T",
+"Nippon Electric Glass Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5233.T",
+"Taiheiyo Cement Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5301.T",
+"Tokai Carbon Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5332.T",
+"TOTO LTD.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5333.T",
+"NGK Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5401.T",
+"Nippon Steel Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5406.T",
+"Kobe Steel, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5411.T",
+"JFE Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5631.T",
+"The Japan Steel Works, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5706.T",
+"Mitsui Kinzoku Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5711.T",
+"Mitsubishi Materials Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5713.T",
+"Sumitomo Metal Mining Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5714.T",
+"Dowa Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5801.T",
+"Furukawa Electric Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5802.T",
+"Sumitomo Electric Industries, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5803.T",
+"Fujikura Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5831.T",
+"Shizuoka Financial Group,Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"5E2.SI",
+"Seatrium Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"6098.T",
+"Recruit Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6103.T",
+"Okuma Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6113.T",
+"Amada Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6146.T",
+"Disco Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6178.T",
+"Japan Post Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6273.T",
+"SMC Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6301.T",
+"Komatsu Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6302.T",
+"Sumitomo Heavy Industries, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6305.T",
+"Hitachi Construction Machinery Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6326.T",
+"Kubota Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6361.T",
+"Ebara Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6367.T",
+"Daikin Industries,Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6471.T",
+"NSK Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6472.T",
+"NTN Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6473.T",
+"JTEKT Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6479.T",
+"MINEBEA MITSUMI Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6501.T",
+"Hitachi, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6503.T",
+"Mitsubishi Electric Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6504.T",
+"Fuji Electric Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6506.T",
+"YASKAWA Electric Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6526.T",
+"Socionext Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6532.T",
+"Baycurrent, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6594.T",
+"Nidec Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6618.HK",
+"JD Health International Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"6645.T",
+"OMRON Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6690.HK",
+"Haier Smart Home Co., Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"6701.T",
+"NEC Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6702.T",
+"Fujitsu Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6723.T",
+"Renesas Electronics Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6724.T",
+"Seiko Epson Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6752.T",
+"Panasonic Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6753.T",
+"Sharp Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6758.T",
+"Sony Group Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6762.T",
+"TDK Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6770.T",
+"Alps Alpine Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6841.T",
+"Yokogawa Electric Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6857.T",
+"Advantest Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6861.T",
+"Keyence Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6862.HK",
+"Haidilao International Holding Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"6902.T",
+"DENSO Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6920.T",
+"Lasertec Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6954.T",
+"Fanuc Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6963.T",
+"ROHM Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6971.T",
+"Kyocera Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6976.T",
+"Taiyo Yuden Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6981.T",
+"Murata Manufacturing Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"6988.T",
+"Nitto Denko Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7004.T",
+"Kanadevia Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7011.T",
+"Mitsubishi Heavy Industries, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7012.T",
+"Kawasaki Heavy Industries, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7013.T",
+"IHI Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7186.T",
+"Yokohama Financial Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7201.T",
+"Nissan Motor Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7202.T",
+"Isuzu Motors Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7203.T",
+"Toyota Motor Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7211.T",
+"Mitsubishi Motors Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7261.T",
+"Mazda Motor Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7267.T",
+"Honda Motor Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7269.T",
+"Suzuki Motor Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7270.T",
+"Subaru Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7272.T",
+"Yamaha Motor Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7453.T",
+"Ryohin Keikaku Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7532.T",
+"Pan Pacific International Holdings Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7731.T",
+"Nikon Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7733.T",
+"Olympus Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7735.T",
+"SCREEN Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7741.T",
+"HOYA Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7751.T",
+"Canon Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7752.T",
+"Ricoh Company, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7832.T",
+"BANDAI NAMCO Holdings Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7911.T",
+"TOPPAN Holdings Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7912.T",
+"Dai Nippon Printing Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7951.T",
+"Yamaha Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"7974.T",
+"Nintendo Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8001.T",
+"ITOCHU Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8002.T",
+"Marubeni Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8015.T",
+"Toyota Tsusho Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8031.T",
+"Mitsui & Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8035.T",
+"Tokyo Electron Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8053.T",
+"Sumitomo Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8058.T",
+"Mitsubishi Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8233.T",
+"Takashimaya Company, Limited",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8252.T",
+"Marui Group Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8253.T",
+"Credit Saison Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8267.T",
+"Aeon Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8304.T",
+"Aozora Bank, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8306.T",
+"Mitsubishi UFJ Financial Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8308.T",
+"Resona Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8309.T",
+"Sumitomo Mitsui Trust Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8316.T",
+"Sumitomo Mitsui Financial Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8331.T",
+"The Chiba Bank, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8354.T",
+"Fukuoka Financial Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8411.T",
+"Mizuho Financial Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8591.T",
+"ORIX Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8601.T",
+"Daiwa Securities Group Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8604.T",
+"Nomura Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8630.T",
+"Sompo Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8697.T",
+"Japan Exchange Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8725.T",
+"MS&AD Insurance Group Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8750.T",
+"Daiichi Life Group, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8766.T",
+"Tokio Marine Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8795.T",
+"T&D Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8801.T",
+"Mitsui Fudosan Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8802.T",
+"Mitsubishi Estate Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8804.T",
+"Tokyo Tatemono Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8830.T",
+"Sumitomo Realty & Development Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"8TRA.DE",
+"Traton SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"9001.T",
+"Tobu Railway Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9005.T",
+"Tokyu Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9007.T",
+"Odakyu Electric Railway Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9008.T",
+"Keio Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9009.T",
+"Keisei Electric Railway Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9020.T",
+"East Japan Railway Company",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9021.T",
+"West Japan Railway Company",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9022.T",
+"Central Japan Railway Company",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9064.T",
+"Yamato Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9101.T",
+"Nippon Yusen Kabushiki Kaisha",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9104.T",
+"Mitsui O.S.K. Lines, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9107.T",
+"Kawasaki Kisen Kaisha, Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9147.T",
+"Nippon Express Holdings, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9201.T",
+"Japan Airlines Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9202.T",
+"ANA Holdings Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9432.T",
+"NTT, Inc.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9433.T",
+"KDDI Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9434.T",
+"SoftBank Corp.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9501.T",
+"Tokyo Electric Power Company Holdings, Incorporated",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9502.T",
+"Chubu Electric Power Company, Incorporated",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9503.T",
+"The Kansai Electric Power Company, Incorporated",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9531.T",
+"Tokyo Gas Co.,Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9532.T",
+"Osaka Gas Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9602.T",
+"Toho Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9618.HK",
+"JD.com, Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9633.HK",
+"Nongfu Spring Co., Ltd.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9735.T",
+"SECOM CO., LTD.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9766.T",
+"Konami Group Corporation",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9843.T",
+"Nitori Holdings Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9888.HK",
+"Baidu, Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9961.HK",
+"Trip.com Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9983.T",
+"Fast Retailing Co., Ltd.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9984.T",
+"SoftBank Group Corp.",
+"Tokyo",
+"EQUITY",
+"JPY"
+],
+[
+"9988.HK",
+"Alibaba Group Holding Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9992.HK",
+"Pop Mart International Group Limited",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9999.HK",
+"NetEase, Inc.",
+"HKSE",
+"EQUITY",
+"HKD"
+],
+[
+"9CI.SI",
+"CapitaLand Investment Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"A",
+"Agilent Technologies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"A17U.SI",
+"CapitaLand Ascendas REIT",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"A2A.MI",
+"A2A S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"A2M.AX",
+"The a2 Milk Company Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AAF.L",
+"Airtel Africa Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AAI.AX",
+"Alcoa Corporation",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AAL.L",
+"Anglo American plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AAPL",
+"Apple Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AAS.L",
+"Aberdeen Asia Focus PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ABB.ST",
+"ABB Ltd",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ABBN.SW",
+"ABB Ltd",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"ABBV",
+"AbbVie Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ABDN.L",
+"Aberdeen Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ABF.L",
+"Associated British Foods plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ABI.BR",
+"Anheuser-Busch InBev SA/NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"ABN.AS",
+"ABN AMRO Bank N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ABNB",
+"Airbnb, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ABT",
+"Abbott Laboratories",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ABX.TO",
+"Barrick Mining Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"AC.PA",
+"Accor SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ACA.PA",
+"Crédit Agricole S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ACGL",
+"Arch Capital Group Ltd.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ACKB.BR",
+"Ackermans & Van Haaren NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"ACN",
+"Accenture plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ACS.MC",
+"ACS, Actividades de Construcción y Servicios, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"ACX.MC",
+"Acerinox, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"AD.AS",
+"Koninklijke Ahold Delhaize N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ADBE",
+"Adobe Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ADDT-B.ST",
+"Addtech AB (publ.)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ADI",
+"Analog Devices, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ADM",
+"Archer-Daniels-Midland Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ADM.L",
+"Admiral Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ADP",
+"Automatic Data Processing, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ADS.DE",
+"adidas AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"ADSK",
+"Autodesk, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ADYEN.AS",
+"Adyen N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"AED.BR",
+"Aedifica NV/SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"AEE",
+"Ameren Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AEM.TO",
+"Agnico Eagle Mines Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"AENA.MC",
+"Aena S.M.E., S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"AEP",
+"American Electric Power Company, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AEP.L",
+"AEP Plantations Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AFI.AX",
+"Australian Foundation Investment Company Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AFL",
+"Aflac Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AFX.DE",
+"Carl Zeiss Meditec AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"AGL.AX",
+"AGL Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AGN.AS",
+"Aegon Ltd.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"AGS.BR",
+"ageas SA/NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"AGT.L",
+"AVI Global Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AI.PA",
+"L'Air Liquide S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"AIA.AX",
+"Auckland International Airport Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AIE.L",
+"Ashoka India Equity Investment Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AIG",
+"American International Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AIR.PA",
+"Airbus SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"AIXA.DE",
+"AIXTRON SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"AIZ",
+"Assurant, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AJB.L",
+"AJ Bell plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AJBU.SI",
+"Keppel DC REIT",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"AJG",
+"Arthur J. Gallagher & Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AKAM",
+"Akamai Technologies, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AKRBP.OL",
+"Aker BP ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"AKZA.AS",
+"Akzo Nobel N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ALB",
+"Albemarle Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ALC.SW",
+"Alcon Inc.",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"ALD.AX",
+"Ampol Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ALFA.L",
+"Alfa Financial Software Holdings PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ALFA.ST",
+"Alfa Laval AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ALGN",
+"Align Technology, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ALK.AX",
+"Alkane Resources Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ALL",
+"The Allstate Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ALL.AX",
+"Aristocrat Leisure Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ALLE",
+"Allegion plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ALQ.AX",
+"ALS Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ALSYDB.CO",
+"AL Sydbank A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"ALV.DE",
+"Allianz SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"ALW.L",
+"Alliance Witan Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ALX.AX",
+"Atlas Arteria Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AMAT",
+"Applied Materials, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AMBU-B.CO",
+"Ambu A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"AMC.AX",
+"Amcor plc",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AMCR",
+"Amcor plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AMD",
+"Advanced Micro Devices, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AME",
+"AMETEK, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AMGN",
+"Amgen Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AMP",
+"Ameriprise Financial, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AMP.AX",
+"AMP Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AMP.MI",
+"Amplifon S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"AMRQ.L",
+"Amaroq Ltd.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AMRZ.SW",
+"Amrize AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"AMS.MC",
+"Amadeus IT Group, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"AMT",
+"American Tower Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AMZN",
+"Amazon.com, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ANA.MC",
+"Acciona, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"ANE.MC",
+"Corporación Acciona Energías Renovables, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"ANET",
+"Arista Networks, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ANN.AX",
+"Ansell Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ANTO.L",
+"Antofagasta plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ANZ.AX",
+"ANZ Group Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AO.L",
+"AO World plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AON",
+"Aon plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AOS",
+"A. O. Smith Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"APA",
+"APA Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"APA.AX",
+"APA Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"APD",
+"Air Products and Chemicals, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"APE.AX",
+"Eagers Automotive Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"APH",
+"Amphenol Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"APN.L",
+"Applied Nutrition Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"APO",
+"Apollo Global Management, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"APP",
+"AppLovin Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"APTV",
+"Aptiv PLC",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ARB.AX",
+"ARB Corporation Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ARE",
+"Alexandria Real Estate Equities, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ARES",
+"Ares Management Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ARG.AX",
+"Argo Investments Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ARGX.BR",
+"argenx SE",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"ASB.AX",
+"Austal Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ASC.L",
+"ASOS Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ASHM.L",
+"Ashmore Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ASL.L",
+"Aberforth Smaller Companies Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ASM.AS",
+"ASM International NV",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ASML.AS",
+"ASML Holding N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ASRNL.AS",
+"ASR Nederland N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"ASSA-B.ST",
+"ASSA ABLOY AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ASX.AX",
+"ASX Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AT1.DE",
+"Aroundtown SA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"ATCO-A.ST",
+"Atlas Copco AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ATD.TO",
+"Alimentation Couche-Tard Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"ATG.L",
+"Auction Technology Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ATO",
+"Atmos Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ATR.L",
+"Schroder Asian Total Return Inv. Company",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ATT.L",
+"Allianz Technology Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ATYM.L",
+"Atalaya Mining Copper, S.A.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AUB.AX",
+"AUB Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AUTO.L",
+"Autotrader Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AV.L",
+"Aviva plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AVGO",
+"Broadcom Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AVIO.MI",
+"Avio S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"AVON.L",
+"Avon Technologies Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AVY",
+"Avery Dennison Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AWK",
+"American Water Works Company, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AXON",
+"Axon Enterprise, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"AXP",
+"American Express Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"AZE.BR",
+"Azelis Group NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"AZJ.AX",
+"Aurizon Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"AZM.MI",
+"Azimut Holding S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"AZN.L",
+"AstraZeneca PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"AZN.ST",
+"AstraZeneca PLC",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"AZO",
+"AutoZone, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BA",
+"The Boeing Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BA.L",
+"BAE Systems plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BAB.L",
+"Babcock International Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BAC",
+"Bank of America Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BAG.L",
+"A.G. BARR p.l.c.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BALL",
+"Ball Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BAM.TO",
+"Brookfield Asset Management Ltd.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BAMI.MI",
+"Banco BPM S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BARC.L",
+"Barclays PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BAS.DE",
+"BASF SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BATS.L",
+"British American Tobacco p.l.c.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BAX",
+"Baxter International Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BAYN.DE",
+"Bayer Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BBOX.L",
+"Tritax Big Box Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BBVA.MC",
+"Banco Bilbao Vizcaya Argentaria, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"BBY",
+"Best Buy Co., Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BBY.L",
+"Balfour Beatty plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BC.MI",
+"Brunello Cucinelli S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BC8.DE",
+"Bechtle AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BCE.TO",
+"BCE Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BCG.L",
+"Baltic Classifieds Group PLC",
+"LSE",
+"EQUITY",
+"EUR"
+],
+[
+"BDX",
+"Becton, Dickinson and Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BE",
+"Bloom Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BEI.DE",
+"Beiersdorf Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BEN",
+"Franklin Templeton Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BEN.AX",
+"Bendigo and Adelaide Bank Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BESI.AS",
+"BE Semiconductor Industries N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"BF-B",
+"Brown-Forman Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BFL.AX",
+"BSP Financial Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BFSA.DE",
+"Befesa S.A.",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BG",
+"Bunge Global SA",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BGA.AX",
+"Bega Cheese Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BGEO.L",
+"Lion Finance Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BGFD.L",
+"Baillie Gifford Japan Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BGL.AX",
+"Bellevue Gold Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BGN.MI",
+"Banca Generali S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BHMG.L",
+"BH Macro Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BHP.AX",
+"BHP Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BIIB",
+"Biogen Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"BIP-UN.TO",
+"Brookfield Infrastructure Partners LP",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BKG.L",
+"The Berkeley Group Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BKNG",
+"Booking Holdings Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"BKR",
+"Baker Hughes Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"BKT.MC",
+"Bankinter, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"BLK",
+"BlackRock, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BLND.L",
+"British Land Company PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BME.L",
+"B&M European Value Retail plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BMED.MI",
+"Banca Mediolanum S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BMO.TO",
+"Bank of Montreal",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BMPS.MI",
+"Banca Monte dei Paschi di Siena S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BMW.DE",
+"Bayerische Motoren Werke Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BMY",
+"Bristol-Myers Squibb Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BMY.L",
+"Bloomsbury Publishing Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BN.PA",
+"Danone S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"BN.TO",
+"Brookfield Corporation Ltd.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BN4.SI",
+"Keppel Ltd.",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"BNKR.L",
+"Bankers Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BNP.PA",
+"BNP Paribas SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"BNR.DE",
+"Brenntag SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BNS.TO",
+"The Bank of Nova Scotia",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"BNY",
+"The Bank of New York Mellon Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BNZL.L",
+"Bunzl plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BOL.ST",
+"Boliden AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"BOQ.AX",
+"Bank of Queensland Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BOSS.DE",
+"Hugo Boss AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"BOWL.L",
+"Hollywood Bowl Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BOY.L",
+"Bodycote plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BP.L",
+"BP p.l.c.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BPCR.L",
+"BioPharma Credit Ord",
+"LSE",
+"EQUITY",
+"USD"
+],
+[
+"BPE.MI",
+"BPER Banca SpA",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"BPT.AX",
+"Beach Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BPT.L",
+"Bridgepoint Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BR",
+"Broadridge Financial Solutions, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BRBY.L",
+"Burberry Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BREE.L",
+"Breedon Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BRG.AX",
+"Breville Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BRGE.L",
+"BlackRock Greater Europe Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BRK-B",
+"Berkshire Hathaway Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BRO",
+"Brown & Brown, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BRSC.L",
+"BlackRock Smaller Companies Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BRWM.L",
+"BlackRock World Mining Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BS6.SI",
+"Yangzijiang Shipbuilding (Holdings) Ltd.",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"BSL.AX",
+"BlueScope Steel Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BSX",
+"Boston Scientific Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BT-A.L",
+"BT Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BTRW.L",
+"Barratt Redrow plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BUOU.SI",
+"Frasers Logistics & Commercial Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"BUT.L",
+"Brunner Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BVI.PA",
+"Bureau Veritas SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"BWLPG.OL",
+"BW LPG Limited",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"BWP.AX",
+"BWP Trust",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BWY.L",
+"Bellway p.l.c.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BX",
+"Blackstone Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BXB.AX",
+"Brambles Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"BXP",
+"BXP, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"BYG.L",
+"Big Yellow Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BYIT.L",
+"Bytes Technology Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"BZU.MI",
+"Buzzi S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"C",
+"Citigroup Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"C09.SI",
+"City Developments Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"C38U.SI",
+"CapitaLand Integrated Commercial Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"C6L.SI",
+"Singapore Airlines Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"CA.PA",
+"Carrefour SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"CABK.MC",
+"CaixaBank, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"CAE.TO",
+"CAE Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CAH",
+"Cardinal Health, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CAP.PA",
+"Capgemini SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"CAR.AX",
+"CAR Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CARL-A.CO",
+"Carlsberg A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"CARL-B.CO",
+"Carlsberg A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"CARR",
+"Carrier Global Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CASY",
+"Casey's General Stores, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CAT",
+"Caterpillar Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CB",
+"Chubb Limited",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CBA.AX",
+"Commonwealth Bank of Australia",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CBG.L",
+"Close Brothers Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CBK.DE",
+"Commerzbank AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"CBOE",
+"Cboe Global Markets, Inc.",
+"Cboe US",
+"EQUITY",
+"USD"
+],
+[
+"CBRE",
+"CBRE Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CCC.L",
+"Computacenter plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CCEP.L",
+"Coca-Cola Europacific Partners PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CCH.L",
+"Coca-Cola HBC AG",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CCI",
+"Crown Castle Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CCL",
+"Carnival Corporation Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CCL-B.TO",
+"CCL Industries Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CCO.TO",
+"Cameco Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CDA.AX",
+"Codan Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CDNS",
+"Cadence Design Systems, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CDW",
+"CDW Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CEG",
+"Constellation Energy Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CEN.AX",
+"Contact Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CF",
+"CF Industries Holdings, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CFG",
+"Citizens Financial Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CFR.SW",
+"Compagnie Financière Richemont SA",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"CGF.AX",
+"Challenger Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CGT.L",
+"Capital Gearing Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CHC.AX",
+"Charter Hall Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CHD",
+"Church & Dwight Co., Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CHG.L",
+"Chemring Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CHRW",
+"C.H. Robinson Worldwide, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CHTR",
+"Charter Communications, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CI",
+"The Cigna Group",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CIA.AX",
+"Champion Iron Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CIEN",
+"Ciena Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CINF",
+"Cincinnati Financial Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CIP.AX",
+"Centuria Industrial REIT",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CKN.L",
+"Clarkson PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CL",
+"Colgate-Palmolive Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CLDN.L",
+"Caledonia Investments Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CLNX.MC",
+"Cellnex Telecom, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"CLS.TO",
+"Celestica Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CLW.AX",
+"Charter Hall Long WALE REIT",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CLX",
+"The Clorox Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CM.TO",
+"Canadian Imperial Bank of Commerce",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CMCSA",
+"Comcast Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CMCX.L",
+"CMC Markets Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CME",
+"CME Group Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CMG",
+"Chipotle Mexican Grill, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CMI",
+"Cummins Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CMM.AX",
+"Capricorn Metals Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CMS",
+"CMS Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CNA.L",
+"Centrica plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CNC",
+"Centene Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CNP",
+"CenterPoint Energy, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CNQ.TO",
+"Canadian Natural Resources Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CNR.TO",
+"Canadian National Railway Company",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CNU.AX",
+"Chorus Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"COA.L",
+"Coats Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"COF",
+"Capital One Financial Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"COH.AX",
+"Cochlear Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"COHR",
+"Coherent Corp.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"COIN",
+"Coinbase Global, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"COL.AX",
+"Coles Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"COL.MC",
+"Colonial SFL, Socimi S. A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"COLO-B.CO",
+"Coloplast A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"CON.DE",
+"Continental Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"COO",
+"The Cooper Companies, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"COP",
+"ConocoPhillips",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"COR",
+"Cencora, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CORD.L",
+"Corilis Digital Infrastructure Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"COST",
+"Costco Wholesale Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"COST.L",
+"Costain Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CP.TO",
+"Canadian Pacific Kansas City Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CPAY",
+"Corpay, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CPG.L",
+"Compass Group PLC",
+"LSE",
+"EQUITY",
+"USD"
+],
+[
+"CPR.MI",
+"Davide Campari-Milano N.V.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"CPRT",
+"Copart, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CPT",
+"Camden Property Trust",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CPU.AX",
+"Computershare Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CQR.AX",
+"Charter Hall Retail REIT",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CRDA.L",
+"Croda International Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CRH",
+"CRH plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CRL",
+"Charles River Laboratories International, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CRM",
+"Salesforce, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CRWD",
+"CrowdStrike Holdings, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CS.PA",
+"AXA SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"CSC.AX",
+"Capstone Copper Corp.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CSCO",
+"Cisco Systems, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CSGP",
+"CoStar Group, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CSL.AX",
+"CSL Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CSN.L",
+"Chesnara plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CSU.TO",
+"Constellation Software Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CSX",
+"CSX Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CTAS",
+"Cintas Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CTC-A.TO",
+"Canadian Tire Corporation, Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CTD.AX",
+"Corporate Travel Management Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CTEC.L",
+"Convatec Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CTSH",
+"Cognizant Technology Solutions Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"CTY.L",
+"City of London Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CURY.L",
+"Currys plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CVE.TO",
+"Cenovus Energy Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"CVNA",
+"Carvana Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CVS",
+"CVS Health Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CVSG.L",
+"CVS Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CVX",
+"Chevron Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"CWK.L",
+"Cranswick plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CWR.L",
+"Ceres Power Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"CWY.AX",
+"Cleanaway Waste Management Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"CYL.AX",
+"Catalyst Metals Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"D",
+"Dominion Energy, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"D01.SI",
+"DFI Retail Group Holdings Limited",
+"SES",
+"EQUITY",
+"USD"
+],
+[
+"D05.SI",
+"DBS Group Holdings Ltd",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"DAL",
+"Delta Air Lines, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DANSKE.CO",
+"Danske Bank A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"DASH",
+"DoorDash, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"DATA.L",
+"GlobalData Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DB1.DE",
+"Deutsche Börse AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DBI.AX",
+"Dalrymple Bay Infrastructure Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DBK.DE",
+"Deutsche Bank Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DCC.L",
+"DCC Energy plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DD",
+"DuPont de Nemours, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DDOG",
+"Datadog, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"DE",
+"Deere & Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DECK",
+"Deckers Outdoor Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DELL",
+"Dell Technologies Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DEMANT.CO",
+"Demant A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"DG",
+"Dollar General Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DG.PA",
+"Vinci SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"DGE.L",
+"Diageo plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DGX",
+"Quest Diagnostics Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DHER.DE",
+"Delivery Hero SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DHI",
+"D.R. Horton, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DHL.DE",
+"DHL AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DHR",
+"Danaher Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DIA",
+"State Street SPDR Dow Jones Industrial Average ETF Trust",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"DIE.BR",
+"D'Ieteren Group SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"DIS",
+"The Walt Disney Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DLN.L",
+"Derwent London Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DLR",
+"Digital Realty Trust, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DLTR",
+"Dollar Tree, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"DNB.OL",
+"DNB Bank ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"DNL.AX",
+"Dyno Nobel Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DNLM.L",
+"Dunelm Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DOC",
+"Healthpeak Properties, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DOCS.L",
+"Dr. Martens plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DOL.TO",
+"Dollarama Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"DOM.L",
+"Domino's Pizza Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DOV",
+"Dover Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DOW",
+"Dow Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DOW.AX",
+"Downer EDI Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DPLM.L",
+"Diploma PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DPZ",
+"Domino's Pizza, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"DRI",
+"Darden Restaurants, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DRO.AX",
+"DroneShield Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DRR.AX",
+"Deterra Royalties Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DRX.L",
+"Drax Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DSCV.L",
+"discoverIE Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"DSFIR.AS",
+"DSM-Firmenich AG",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"DSV.CO",
+"DSV A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"DSY.PA",
+"Dassault Systèmes SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"DTE",
+"DTE Energy Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DTE.DE",
+"Deutsche Telekom AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DTG.DE",
+"Daimler Truck Holding AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"DUK",
+"Duke Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DVA",
+"DaVita Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DVN",
+"Devon Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"DXCM",
+"DexCom, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"DXS.AX",
+"DEXUS",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"DYL.AX",
+"Deep Yellow Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EBAY",
+"eBay Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EBO.AX",
+"EBOS Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ECHO",
+"EchoStar Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ECL",
+"Ecolab Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ED",
+"Consolidated Edison, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EDIN.L",
+"Edinburgh Investment Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EDV.AX",
+"Endeavour Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EDV.L",
+"Endeavour Mining plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EEM",
+"iShares MSCI Emerging Markets ETF",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"EFX",
+"Equifax Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EG",
+"Everest Group, Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EIX",
+"Edison International",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EL",
+"The Estée Lauder Companies Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EL.PA",
+"EssilorLuxottica Société anonyme",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ELE.MC",
+"Endesa, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"ELI.BR",
+"Elia Group SA/NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"ELISA.HE",
+"Elisa Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"ELM.L",
+"Elementis plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ELV",
+"Elevance Health, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EMA.TO",
+"Emera Incorporated",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"EME",
+"EMCOR Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EMG.L",
+"Man Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EMR",
+"Emerson Electric Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EMR.AX",
+"Emerald Resources NL",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EN.PA",
+"Bouygues SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ENB.TO",
+"Enbridge Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"ENEL.MI",
+"Enel SpA",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"ENG.MC",
+"Enagás, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"ENGI.PA",
+"Engie SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ENI.MI",
+"Eni S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"ENOG.L",
+"Energean plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ENQ.L",
+"EnQuest PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ENR.DE",
+"Siemens Energy AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"ENT.L",
+"Entain Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ENX.PA",
+"Euronext N.V.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"EOAN.DE",
+"E.ON SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"EOG",
+"EOG Resources, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EOS.AX",
+"Electro Optic Systems Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EPI-A.ST",
+"Epiroc AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"EQIX",
+"Equinix, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EQNR.OL",
+"Equinor ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"EQT",
+"EQT Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EQT.ST",
+"EQT AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ERF.PA",
+"Eurofins Scientific SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ERIC-B.ST",
+"Telefonaktiebolaget LM Ericsson (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ERIE",
+"Erie Indemnity Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ES",
+"Eversource Energy",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ESCT.L",
+"The European Smaller Companies Trust PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ESS",
+"Essex Property Trust, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ESSITY-B.ST",
+"Essity AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"ETN",
+"Eaton Corporation plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ETR",
+"Entergy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EVD.DE",
+"CTS Eventim AG & Co. KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"EVK.DE",
+"Evonik Industries AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"EVN.AX",
+"Evolution Mining Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EVO.ST",
+"Evolution AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"EVRG",
+"Evergy, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EVT.AX",
+"EVT Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"EVT.DE",
+"Evotec SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"EW",
+"Edwards Lifesciences Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EWG.L",
+"Eurowag Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EWI.L",
+"Edinburgh Worldwide Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EWJ",
+"iShares MSCI Japan ETF",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"EXC",
+"Exelon Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EXE",
+"Expand Energy Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EXO.AS",
+"Exor N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"EXPD",
+"Expeditors International of Washington, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EXPE",
+"Expedia Group, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"EXPN.L",
+"Experian plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"EXR",
+"Extra Space Storage Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"EZJ.L",
+"easyJet plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"F",
+"Ford Motor Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"F34.SI",
+"Wilmar International Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"FAN.L",
+"Volution Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FANG",
+"Diamondback Energy, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FAST",
+"Fastenal Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FBK.MI",
+"FinecoBank Banca Fineco S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"FBU.AX",
+"Fletcher Building Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"FCH.L",
+"Funding Circle Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FCIT.L",
+"F&C Investment Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FCSS.L",
+"Fidelity China Special Situations Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FCT.MI",
+"Fincantieri S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"FCX",
+"Freeport-McMoRan Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FDR.MC",
+"Fluidra, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"FDS",
+"FactSet Research Systems Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FDX",
+"FedEx Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FDXF",
+"FedEx Freight Holding Company, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FE",
+"FirstEnergy Corp.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FEML.L",
+"Fidelity Emerging Markets Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FER.MC",
+"Ferrovial N.V.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"FERG",
+"Ferguson Enterprises Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FEV.L",
+"Fidelity European Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FEZ",
+"State Street SPDR EURO STOXX 50 ETF",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"FFH.TO",
+"Fairfax Financial Holdings Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"FFIV",
+"F5, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FGEN.L",
+"Foresight Environmental Infrastructure Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FGP.L",
+"FirstGroup plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FGR.PA",
+"Eiffage SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"FGT.L",
+"Finsbury Growth & Income Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FICO",
+"Fair Isaac Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FIS",
+"Fidelity National Information Services, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FISV",
+"Fiserv, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FITB",
+"Fifth Third Bancorp",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FIX",
+"Comfort Systems USA, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FLEX",
+"Flex Ltd.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FLS.CO",
+"FLSmidth & Co. A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"FLT.AX",
+"Flight Centre Travel Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"FM.TO",
+"First Quantum Minerals Ltd.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"FME.DE",
+"Fresenius Medical Care AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"FMG.AX",
+"Fortescue Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"FNTN.DE",
+"freenet AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"FNV.TO",
+"Franco-Nevada Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"FORTUM.HE",
+"Fortum Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"FOUR.L",
+"4imprint Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FOX",
+"Fox Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FOXA",
+"Fox Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FPE3.DE",
+"Fuchs SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"FPH.AX",
+"Fisher & Paykel Healthcare Corporation Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"FRA.DE",
+"Fraport AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"FRAS.L",
+"Frasers Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FRE.DE",
+"Fresenius SE & Co. KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"FRES.L",
+"Fresnillo plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FRO.OL",
+"Frontline plc",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"FRT",
+"Federal Realty Investment Trust",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"FRW.AX",
+"Freightways Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"FSG.L",
+"Foresight Group Holdings Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FSLR",
+"First Solar, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FSV.L",
+"Fidelity Special Values Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"FSV.TO",
+"FirstService Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"FTNT",
+"Fortinet, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"FTS.TO",
+"Fortis Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"FTSEMIB.MI",
+"FTSE MIB Index",
+"Milan",
+"INDEX",
+"EUR"
+],
+[
+"FTV",
+"Fortive Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"G.MI",
+"Assicurazioni Generali S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"G13.SI",
+"Genting Singapore Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"G1A.DE",
+"GEA Group Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"G24.DE",
+"Scout24 SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"GALD.SW",
+"Galderma Group AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"GAMA.L",
+"Gamma Communications plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GAW.L",
+"Games Workshop Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GBF.DE",
+"Bilfinger SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"GBLB.BR",
+"Groupe Bruxelles Lambert SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"GCP.L",
+"GCP Infrastructure Investments Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GD",
+"General Dynamics Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GDDY",
+"GoDaddy Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GDG.AX",
+"Generation Development Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GDWN.L",
+"Goodwin PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GE",
+"GE Aerospace",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GEBN.SW",
+"Geberit AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"GEHC",
+"GE HealthCare Technologies Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GEN",
+"Gen Digital Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GEN.L",
+"Genuit Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GEV",
+"GE Vernova Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GFRD.L",
+"Galliford Try Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GFTU.L",
+"Grafton Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GGP.AX",
+"Greatland Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GIB-A.TO",
+"CGI Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"GIL.TO",
+"Gildan Activewear Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"GILD",
+"Gilead Sciences, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GIS",
+"General Mills, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GIVN.SW",
+"Givaudan SA",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"GJF.OL",
+"Gjensidige Forsikring ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"GL",
+"Globe Life Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GLD",
+"SPDR Gold Shares",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"GLE.PA",
+"Société Générale Société anonyme",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"GLEN.L",
+"Glencore plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GLW",
+"Corning Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GM",
+"General Motors Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GMAB.CO",
+"Genmab A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"GMD.AX",
+"Genesis Minerals Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GMG.AX",
+"Goodman Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GN.CO",
+"GN Store Nord A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"GNC.L",
+"Greencore Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GNE.AX",
+"Genesis Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GNRC",
+"Generac Holdings Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GNS.L",
+"Genus plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GOOG",
+"Alphabet Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GOOGL",
+"Alphabet Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"GPC",
+"Genuine Parts Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GPE.L",
+"Great Portland Estates Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GPN",
+"Global Payments Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GPT.AX",
+"The GPT Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GQG.AX",
+"GQG Partners Inc.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"GRF.MC",
+"Grifols, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"GRG.L",
+"Greggs plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GRI.L",
+"Grainger plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GRMN",
+"Garmin Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GROW.L",
+"Molten Ventures Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GS",
+"The Goldman Sachs Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GSCT.L",
+"The Global Smaller Companies Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GSK.L",
+"GSK plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"GWW",
+"W.W. Grainger, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"GXI.DE",
+"Gerresheimer AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"H.TO",
+"Hydro One Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"H78.SI",
+"Hongkong Land Holdings Limited",
+"SES",
+"EQUITY",
+"USD"
+],
+[
+"HAFNI.OL",
+"Hafnia Limited",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"HAG.DE",
+"Hensoldt AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HAL",
+"Halliburton Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HANA.L",
+"Hansa Investment Company Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HAS",
+"Hasbro, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HAS.L",
+"Hays plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HAUTO.OL",
+"Höegh Autoliners ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"HBAN",
+"Huntington Bancshares Incorporated",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HBR.L",
+"Harbour Energy plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HCA",
+"HCA Healthcare, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HD",
+"The Home Depot, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HDN.AX",
+"HomeCo Daily Needs REIT",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"HEI.DE",
+"Heidelberg Materials AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HEIA.AS",
+"Heineken N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"HEN3.DE",
+"Henkel AG & Co. KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HER.MI",
+"Hera S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"HEXA-B.ST",
+"Hexagon AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"HFD.L",
+"Halfords Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HFEL.L",
+"Henderson Far East Income Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HFG.DE",
+"HelloFresh SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HFG.L",
+"Hilton Food Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HGT.L",
+"HgCapital Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HIAB.HE",
+"Hiab Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"HICL.L",
+"HICL Infrastructure PLC Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HIG",
+"The Hartford Insurance Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HII",
+"Huntington Ingalls Industries, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HIK.L",
+"Hikma Pharmaceuticals PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HILS.L",
+"Hill & Smith PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HLE.DE",
+"HELLA GmbH & Co. KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HLMA.L",
+"Halma plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HLN.L",
+"Haleon plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HLT",
+"Hilton Worldwide Holdings Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HM-B.ST",
+"H & M Hennes & Mauritz AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"HMSO.L",
+"Hammerson Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HNR1.DE",
+"Hannover Rück SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HO.PA",
+"Thales S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"HOC.L",
+"Hochschild Mining plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HOLN.SW",
+"Holcim AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"HON",
+"Honeywell International Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HONA",
+"Honeywell Aerospace Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HOOD",
+"Robinhood Markets, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HOT.DE",
+"HOCHTIEF Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"HPE",
+"Hewlett Packard Enterprise Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HPQ",
+"HP Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HRI.L",
+"Herald Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HRL",
+"Hormel Foods Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HSBA.L",
+"HSBC Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HSIC",
+"Henry Schein, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HSL.L",
+"Henderson Smaller Companies Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HST",
+"Host Hotels & Resorts, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"HSX.L",
+"Hiscox Ltd",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HSY",
+"The Hershey Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HTG.L",
+"Hunting PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HTWS.L",
+"Helios Towers plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HUB.AX",
+"HUB24 Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"HUBB",
+"Hubbell Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HUH1V.HE",
+"Huhtamäki Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"HUM",
+"Humana Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"HVN.AX",
+"Harvey Norman Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"HVPE.L",
+"HarbourVest Global Private Equity Ltd.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HWDN.L",
+"Howden Joinery Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"HWM",
+"Howmet Aerospace Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IAD.L",
+"Invesco Asia Dragon Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IAG.AX",
+"Insurance Australia Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"IAG.L",
+"International Consolidated Airlines Group S.A.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IAG.MC",
+"International Consolidated Airlines Group S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"IBE.MC",
+"Iberdrola, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"IBKR",
+"Interactive Brokers Group, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"IBM",
+"International Business Machines Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ICE",
+"Intercontinental Exchange, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ICG.L",
+"ICG plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ICGT.L",
+"ICG Enterprise Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IDR.MC",
+"Indra Sistemas, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"IDXX",
+"IDEXX Laboratories, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"IEX",
+"IDEX Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IFC.TO",
+"Intact Financial Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"IFF",
+"International Flavors & Fragrances Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IFT.AX",
+"Infratil Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"IFX.DE",
+"Infineon Technologies AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"IG.MI",
+"Italgas S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"IGET.L",
+"Invesco Global Equity Income Trust ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IGG.L",
+"IG Group Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IGO.AX",
+"IGO Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"IHG.L",
+"InterContinental Hotels Group PLC",
+"LSE",
+"EQUITY",
+"USD"
+],
+[
+"IHP.L",
+"IntegraFin Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"III.L",
+"3i Group Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ILMN",
+"Illumina, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ILU.AX",
+"Iluka Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"IMB.L",
+"Imperial Brands PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IMCD.AS",
+"IMCD N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"IMD.AX",
+"Imdex Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"IMI.L",
+"IMI plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IMO.TO",
+"Imperial Oil Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"INCH.L",
+"Inchcape plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"INCY",
+"Incyte Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"INDU-C.ST",
+"AB Industrivärden (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"INF.L",
+"Informa plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"INGA.AS",
+"ING Groep N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"INPP.L",
+"International Public Partnerships Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"INTC",
+"Intel Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"INTU",
+"Intuit Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"INVE-B.ST",
+"Investor AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"INVH",
+"Invitation Homes Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"INVP.L",
+"Investec Group",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"INW.MI",
+"Infrastrutture Wireless Italiane S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"IP",
+"International Paper Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IPO.L",
+"IP Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IQV",
+"IQVIA Holdings Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IR",
+"Ingersoll Rand Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IRM",
+"Iron Mountain Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ISP.MI",
+"Intesa Sanpaolo S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"ISRG",
+"Intuitive Surgical, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ISS.CO",
+"ISS A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"IT",
+"Gartner, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ITH.L",
+"Ithaca Energy plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ITRK.L",
+"Intertek Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ITV.L",
+"ITV plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ITW",
+"Illinois Tool Works Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ITX.MC",
+"Industria de Diseño Textil, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"IVZ",
+"Invesco Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"IWG.L",
+"International Workplace Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"IWM",
+"iShares Russell 2000 ETF",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"J",
+"Jacobs Solutions Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"J36.SI",
+"Jardine Matheson Holdings Limited",
+"SES",
+"EQUITY",
+"USD"
+],
+[
+"J69U.SI",
+"Frasers Centrepoint Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"JAM.L",
+"JPMorgan American Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JBH.AX",
+"JB Hi-Fi Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"JBHT",
+"J.B. Hunt Transport Services, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"JBL",
+"Jabil Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"JCH.L",
+"JPMorgan Claverhouse Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JCI",
+"Johnson Controls International plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"JD.L",
+"JD Sports Fashion Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JDW.L",
+"J D Wetherspoon plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JEDT.L",
+"JPMorgan European Discovery Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JEGI.L",
+"JPMorgan European Growth & Income Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JEMI.L",
+"JPMorgan Emerging Markets Div Inc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JEN.DE",
+"Jenoptik AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"JFJ.L",
+"JPMorgan Japanese Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JGGI.L",
+"JPMorgan Global Growth & Income Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JHX.AX",
+"James Hardie Industries plc",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"JKHY",
+"Jack Henry & Associates, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"JMAT.L",
+"Johnson Matthey Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JMGI.L",
+"JPMorgan Emerging Markets Growth & Income plc.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JNJ",
+"Johnson & Johnson",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"JPM",
+"JPMorgan Chase & Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"JSG.L",
+"Johnson Service Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JUN3.DE",
+"Jungheinrich Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"JUP.L",
+"Jupiter Fund Management Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"JYSK.CO",
+"Jyske Bank A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"K.TO",
+"Kinross Gold Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"KALMAR.HE",
+"Kalmar Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"KBC.BR",
+"KBC Group NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"KBX.DE",
+"Knorr-Bremse AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"KCR.HE",
+"Konecranes Plc",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"KDP",
+"Keurig Dr Pepper Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"KEMIRA.HE",
+"Kemira Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"KER.PA",
+"Kering SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"KESKOB.HE",
+"Kesko Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"KEY",
+"KeyCorp",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KEYS",
+"Keysight Technologies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KGF.L",
+"Kingfisher plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"KGX.DE",
+"KION GROUP AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"KHC",
+"The Kraft Heinz Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KIE.L",
+"Kier Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"KIM",
+"Kimco Realty Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KKR",
+"KKR & Co. Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KLAC",
+"KLA Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"KLR.L",
+"Keller Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"KMB",
+"Kimberly-Clark Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"KMI",
+"Kinder Morgan, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KNEBV.HE",
+"KONE Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"KNOS.L",
+"Kainos Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"KO",
+"The Coca-Cola Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KOG.OL",
+"Kongsberg Gruppen ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"KPN.AS",
+"Koninklijke KPN N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"KR",
+"The Kroger Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"KRN.DE",
+"Krones AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"L",
+"Loews Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"L.TO",
+"Loblaw Companies Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"L1G.AX",
+"L1 Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LAND.L",
+"Land Securities Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LDO.MI",
+"Leonardo S.p.a.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"LDOS",
+"Leidos Holdings, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LEG.DE",
+"LEG Immobilien SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"LEN",
+"Lennar Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LGEN.L",
+"Legal & General Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LH",
+"Labcorp Holdings Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LHA.DE",
+"Deutsche Lufthansa AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"LHX",
+"L3Harris Technologies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LIFCO-B.ST",
+"Lifco AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"LII",
+"Lennox International Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LIN",
+"Linde plc",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"LITE",
+"Lumentum Holdings Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"LLC.AX",
+"Lendlease Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LLOY.L",
+"Lloyds Banking Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LLY",
+"Eli Lilly and Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LMP.L",
+"LondonMetric Property Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LMT",
+"Lockheed Martin Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LNT",
+"Alliant Energy Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"LNW.AX",
+"Light & Wonder, Inc.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LOG.MC",
+"Logista Integral, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"LOGN.SW",
+"Logitech International S.A.",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"LONN.SW",
+"Lonza Group AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"LOTB.BR",
+"Lotus Bakeries NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"LOV.AX",
+"Lovisa Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LOW",
+"Lowe's Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LR.PA",
+"Legrand SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"LRCX",
+"Lam Research Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"LRE.L",
+"Lancashire Holdings Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LSEG.L",
+"London Stock Exchange Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LSF.AX",
+"L1 Long Short Fund Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LTMC.MI",
+"Lottomatica Group S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"LTR.AX",
+"Liontown Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LULU",
+"lululemon athletica inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"LUV",
+"Southwest Airlines Co.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LVS",
+"Las Vegas Sands Corp.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LWDB.L",
+"Law Debenture Corporation Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"LXS.DE",
+"LANXESS Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"LYB",
+"LyondellBasell Industries N.V.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"LYC.AX",
+"Lynas Rare Earths Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"LYV",
+"Live Nation Entertainment, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"M44U.SI",
+"Mapletree Logistics Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"MA",
+"Mastercard Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MAA",
+"Mid-America Apartment Communities, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MAB.L",
+"Mitchells & Butlers plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MAERSK-A.CO",
+"A.P. Møller - Mærsk A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"MAERSK-B.CO",
+"A.P. Møller - Mærsk A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"MANTA.HE",
+"Mandatum Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"MAP.MC",
+"Mapfre, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"MAR",
+"Marriott International, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MAS",
+"Masco Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MB.MI",
+"Mediobanca Banca di Credito Finanziario S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"MBG.DE",
+"Mercedes-Benz Group AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"MC.PA",
+"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"MCD",
+"McDonald's Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MCHP",
+"Microchip Technology Incorporated",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MCK",
+"McKesson Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MCO",
+"Moody's Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MCY.AX",
+"Mercury NZ Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MDLZ",
+"Mondelez International, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MDT",
+"Medtronic plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ME8U.SI",
+"Mapletree Industrial Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"MEGP.L",
+"ME Group International plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MELE.BR",
+"Melexis NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"MET",
+"MetLife, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"META",
+"Meta Platforms, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"METSO.HE",
+"Metso Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"MEZ.AX",
+"Meridian Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MFC.TO",
+"Manulife Financial Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"MFF.AX",
+"MFF Capital Investments Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MFG.AX",
+"Magellan Financial Group Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MG.TO",
+"Magna International Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"MGAM.L",
+"Morgan Advanced Materials plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MGM",
+"MGM Resorts International",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MGNS.L",
+"Morgan Sindall Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MGR.AX",
+"Mirvac Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MIN.AX",
+"Mineral Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MKC",
+"McCormick & Company, Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MKS.L",
+"Marks and Spencer Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ML.PA",
+"Compagnie Générale des Établissements Michelin Société en commandite par actions",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"MLM",
+"Martin Marietta Materials, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MMM",
+"3M Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MND.AX",
+"Monadelphous Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MNDI.L",
+"Mondi plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MNG.L",
+"M&G plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MNKS.L",
+"Monks Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MNO.L",
+"Meridian Mining Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MNST",
+"Monster Beverage Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MNTN.L",
+"The Schiehallion Fund Limited",
+"LSE",
+"EQUITY",
+"USD"
+],
+[
+"MO",
+"Altria Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MONC.MI",
+"Moncler S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"MONT.BR",
+"Montea Comm. VA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"MONY.L",
+"MONY Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MOON.L",
+"Moonpig Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MOS",
+"The Mosaic Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MOWI.OL",
+"Mowi ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"MPC",
+"Marathon Petroleum Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MPCC.OL",
+"MPC Container Ships ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"MPL.AX",
+"Medibank Private Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MPWR",
+"Monolithic Power Systems, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MQG.AX",
+"Macquarie Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MRC.L",
+"Mercantile Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MRCH.L",
+"Merchants Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MRK",
+"Merck & Co., Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MRK.DE",
+"Merck KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"MRL.MC",
+"MERLIN Properties SOCIMI, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"MRNA",
+"Moderna, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MRO.L",
+"Melrose Industries PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MRSH",
+"Marsh & McLennan Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MRU.TO",
+"Metro Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"MRVL",
+"Marvell Technology, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MS",
+"Morgan Stanley",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MSB.AX",
+"Mesoblast Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MSCI",
+"MSCI Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MSFT",
+"Microsoft Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MSI",
+"Motorola Solutions, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MT.AS",
+"ArcelorMittal S.A.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"MTB",
+"M&T Bank Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MTD",
+"Mettler-Toledo International Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"MTLN.L",
+"Metlen Energy & Metals PLC",
+"LSE",
+"EQUITY",
+"EUR"
+],
+[
+"MTO.L",
+"Mitie Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MTRO.L",
+"Metro Bank Holdings PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MTS.AX",
+"Metcash Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MTS.MC",
+"ArcelorMittal S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"MTX.DE",
+"MTU Aero Engines AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"MU",
+"Micron Technology, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"MUT.L",
+"Murray Income Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"MUV2.DE",
+"Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"MXT.AX",
+"Metrics Master Income Trust",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"MYI.L",
+"Murray International Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"N2IU.SI",
+"Mapletree Pan Asia Commercial Trust",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"N91.L",
+"Ninety One Group",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NAB.AX",
+"National Australia Bank Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NAIT.L",
+"North American Income Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NAS.L",
+"North Atlantic Smaller Cos Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NAS.OL",
+"Norwegian Air Shuttle ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"NBPE.L",
+"Neuberger Private Equity Partners Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NCC.L",
+"NCC Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NCLH",
+"Norwegian Cruise Line Holdings Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NDA-FI.HE",
+"Nordea Bank Abp",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"NDA-SE.ST",
+"Nordea Bank Abp",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"NDA.DE",
+"Aurubis AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"NDAQ",
+"Nasdaq, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NDSN",
+"Nordson Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NDX1.DE",
+"Nordex SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"NEE",
+"NextEra Energy, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NEM",
+"Newmont Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NEM.AX",
+"Newmont Corporation",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NEM.DE",
+"Nemetschek SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"NESN.SW",
+"Nestlé S.A.",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"NESTE.HE",
+"Neste Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"NEXI.MI",
+"Nexi S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"NFLX",
+"Netflix, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NG.L",
+"National Grid plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NHC.AX",
+"New Hope Corporation Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NHF.AX",
+"nib holdings limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NHY.OL",
+"Norsk Hydro ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"NI",
+"NiSource Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NIBE-B.ST",
+"NIBE Industrier AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"NIC.AX",
+"Nickel Industries Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NKE",
+"NIKE, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NKT.CO",
+"NKT A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"NN.AS",
+"NN Group N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"NOC",
+"Northrop Grumman Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NOD.OL",
+"Nordic Semiconductor ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"NOKIA.HE",
+"Nokia Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"NOVN.SW",
+"Novartis AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"NOVO-B.CO",
+"Novo Nordisk A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"NOW",
+"ServiceNow, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NRG",
+"NRG Energy, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NSC",
+"Norfolk Southern Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NSIS-B.CO",
+"Novozymes A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"NST.AX",
+"Northern Star Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NTAP",
+"NetApp, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NTGY.MC",
+"Naturgy Energy Group, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"NTR.TO",
+"Nutrien Ltd.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"NTRS",
+"Northern Trust Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NUE",
+"Nucor Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NVDA",
+"NVIDIA Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NVR",
+"NVR, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"NWG.L",
+"NatWest Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"NWH.AX",
+"NRW Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NWL.AX",
+"Netwealth Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NWS",
+"News Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NWS.AX",
+"News Corporation",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NWSA",
+"News Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NXG.AX",
+"NexGen Energy Ltd.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NXPI",
+"NXP Semiconductors N.V.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"NXT.AX",
+"NEXTDC Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"NXT.L",
+"NEXT plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"O",
+"Realty Income Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"O39.SI",
+"Oversea-Chinese Banking Corporation Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"OBM.AX",
+"Ora Banda Mining Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"OCDO.L",
+"Ocado Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"OCI.L",
+"Oakley Capital Investments Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ODFL",
+"Old Dominion Freight Line, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"OKE",
+"ONEOK, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"OKTA",
+"Okta, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"OMC",
+"Omnicom Group Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ON",
+"ON Semiconductor Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ONT.L",
+"Oxford Nanopore Technologies plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"OR.PA",
+"L'Oréal S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ORA.AX",
+"Orora Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ORA.PA",
+"Orange S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ORCL",
+"Oracle Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ORG.AX",
+"Origin Energy Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ORI.AX",
+"Orica Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ORK.OL",
+"Orkla ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"ORLY",
+"O'Reilly Automotive, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ORNBV.HE",
+"Orion Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"ORSTED.CO",
+"Ørsted A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"OSB.L",
+"OSB Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"OTEX.TO",
+"Open Text Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"OTIS",
+"Otis Worldwide Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"OUT1V.HE",
+"Outokumpu Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"OXB.L",
+"Oxford Biomedica plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"OXIG.L",
+"Oxford Instruments plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"OXY",
+"Occidental Petroleum Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"P",
+"Everpure, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PAF.L",
+"Pan African Resources PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PAG.L",
+"Paragon Banking Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PAGE.L",
+"Michael Page Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PAH3.DE",
+"Porsche Automobil Holding SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"PANW",
+"Palo Alto Networks, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PAYX",
+"Paychex, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PCAR",
+"PACCAR Inc",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PCG",
+"PG&E Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PCGH.L",
+"Polar Capital Glb Healthcare Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PCT.L",
+"Polar Capital Technology Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PDI.AX",
+"PDI Gold Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PDN.AX",
+"Paladin Energy Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PEG",
+"Public Service Enterprise Group Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PEP",
+"PepsiCo, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PETS.L",
+"Pets at Home Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PEY.L",
+"Partners Group Private Equity Limited",
+"LSE",
+"EQUITY",
+"EUR"
+],
+[
+"PFD.L",
+"Premier Foods plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PFE",
+"Pfizer Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PFG",
+"Principal Financial Group, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PG",
+"The Procter & Gamble Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PGHN.SW",
+"Partners Group Holding AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"PGR",
+"The Progressive Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PH",
+"Parker-Hannifin Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PHI.L",
+"Pacific Horizon Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PHIA.AS",
+"Koninklijke Philips N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"PHM",
+"PulteGroup, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PHP.L",
+"Primary Health Properties Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PIN.L",
+"Pantheon International Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PINT.L",
+"Pantheon Infrastructure Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PIRC.MI",
+"Pirelli & C. S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"PKG",
+"Packaging Corporation of America",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PLD",
+"Prologis, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PLS.AX",
+"PLS Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PLTR",
+"Palantir Technologies Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PLUS.L",
+"Plus500 Ltd.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PM",
+"Philip Morris International Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PME.AX",
+"Pro Medicus Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PMV.AX",
+"Premier Investments Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PNC",
+"The PNC Financial Services Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PNDORA.CO",
+"Pandora A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"PNI.AX",
+"Pinnacle Investment Management Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PNL.L",
+"Personal Assets Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PNN.L",
+"Pennon Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PNR",
+"Pentair plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PNW",
+"Pinnacle West Capital Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PODD",
+"Insulet Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"POLN.L",
+"Pollen Street Group Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"POW.TO",
+"Power Corporation of Canada",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"PPET.L",
+"Patria Private Equity Trust",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PPG",
+"PPG Industries, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PPH.L",
+"PPHE Hotel Group Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PPL",
+"PPL Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PPL.TO",
+"Pembina Pipeline Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"PPT.AX",
+"Perpetual Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PRN.AX",
+"Perenti Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PRN.L",
+"Princes Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PRU",
+"Prudential Financial, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PRU.AX",
+"Perseus Mining Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PRU.L",
+"Prudential plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PRX.AS",
+"Prosus N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"PRY.MI",
+"Prysmian S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"PSA",
+"Public Storage",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PSH.L",
+"Pershing Square Holdings, Ltd.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PSN.L",
+"Persimmon Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PSON.L",
+"Pearson plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PST.MI",
+"Poste Italiane S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"PSX",
+"Phillips 66",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PTC",
+"PTC Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"PTEC.L",
+"Playtech plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"PUB.PA",
+"Publicis Groupe S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"PUIG.MC",
+"Puig Brands, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"PUM.DE",
+"PUMA SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"PWR",
+"Quanta Services, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"PXA.AX",
+"PEXA Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"PYPL",
+"PayPal Holdings, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"Q",
+"Qnity Electronics, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"QAN.AX",
+"Qantas Airways Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"QBE.AX",
+"QBE Insurance Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"QCOM",
+"QUALCOMM Incorporated",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"QIA.DE",
+"Qiagen N.V.",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"QLT.L",
+"Quilter plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"QQ.L",
+"QinetiQ Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"QQQ",
+"Invesco QQQ Trust",
+"NasdaqGM",
+"ETF",
+"USD"
+],
+[
+"QSR.TO",
+"Restaurant Brands International Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"QTCOM.HE",
+"Qt Group Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"QUB.AX",
+"Qube Holdings Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RAA.DE",
+"RATIONAL Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"RACE.MI",
+"Ferrari N.V.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"RAND.AS",
+"Randstad N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"RAT.L",
+"Rathbones Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RBREW.CO",
+"Royal Unibrew A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"RCI-B.TO",
+"Rogers Communications Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"RCL",
+"Royal Caribbean Cruises Ltd.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RCP.L",
+"RIT Capital Partners Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RDC.DE",
+"Redcare Pharmacy NV",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"RDDT",
+"Reddit, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RDX.AX",
+"Redox Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"REA.AX",
+"REA Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RED.MC",
+"Redeia Corporación, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"REG",
+"Regency Centers Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"REG.AX",
+"Regis Healthcare Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"REGN",
+"Regeneron Pharmaceuticals, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"REH.AX",
+"Reece Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"REL.L",
+"RELX PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"REN.AS",
+"RELX PLC",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"REP.MC",
+"Repsol, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"RF",
+"Regions Financial Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RGN.AX",
+"Region Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RHC.AX",
+"Ramsay Health Care Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RHIM.L",
+"RHI Magnesita N.V.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RHM.DE",
+"Rheinmetall AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"RI.PA",
+"Pernod Ricard SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"RICA.L",
+"Ruffer Investment Company Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RIO.AX",
+"Rio Tinto Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RIO.L",
+"Rio Tinto Group",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RJF",
+"Raymond James Financial, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RKT",
+"Rocket Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RKT.L",
+"Reckitt Benckiser Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RL",
+"Ralph Lauren Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RMD",
+"ResMed Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RMD.AX",
+"ResMed Inc.",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RMS.AX",
+"Ramelius Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RMS.PA",
+"Hermès International Société en commandite par actions",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"RMV.L",
+"Rightmove plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RNK.L",
+"The Rank Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RNO.PA",
+"Renault SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"ROCK-A.CO",
+"Rockwool A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"ROCK-B.CO",
+"Rockwool A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"ROK",
+"Rockwell Automation, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ROL",
+"Rollins, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ROP",
+"Roper Technologies, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ROP.SW",
+"Roche Holding AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"ROR.L",
+"Rotork plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ROSE.L",
+"Rosebank Industries plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ROST",
+"Ross Stores, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ROVI.MC",
+"Laboratorios Farmaceuticos Rovi, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"RPI.L",
+"Raspberry Pi Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RR.L",
+"Rolls-Royce Holdings plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RRL.AX",
+"Regis Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RRTL.DE",
+"RTL Group S.A.",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"RS1.L",
+"RS Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RSG",
+"Republic Services, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RSG.AX",
+"Resolute Mining Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RSW.L",
+"Renishaw plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RTO.L",
+"Rentokil Initial plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"RTW.L",
+"RTW Biotech Opportunities Ltd",
+"LSE",
+"EQUITY",
+"USD"
+],
+[
+"RTX",
+"RTX Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RVTY",
+"Revvity, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"RWC.AX",
+"Reliance Worldwide Corporation Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"RWE.DE",
+"RWE Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"RY.TO",
+"Royal Bank of Canada",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"RYM.AX",
+"Ryman Healthcare Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"S32.AX",
+"South32 Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"S58.SI",
+"SATS Ltd.",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"S63.SI",
+"Singapore Technologies Engineering Ltd",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"S68.SI",
+"Singapore Exchange Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"SAAB-B.ST",
+"Saab AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SAB.MC",
+"Banco de Sabadell, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"SAF.PA",
+"Safran SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"SAFE.L",
+"Safestore Holdings Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SAGA.L",
+"Saga plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SAIN.L",
+"Scottish American Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SALM.OL",
+"SalMar ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"SAMPO.HE",
+"Sampo Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"SAN.MC",
+"Banco Santander, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"SAN.PA",
+"Sanofi",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"SAND.ST",
+"Sandvik AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SAP.DE",
+"SAP SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SAP.TO",
+"Saputo Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"SAX.DE",
+"Ströer SE & Co. KGaA",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SBAC",
+"SBA Communications Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SBRY.L",
+"J Sainsbury plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SBUX",
+"Starbucks Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SCA-B.ST",
+"Svenska Cellulosa Aktiebolaget SCA (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SCG.AX",
+"Scentre Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SCHW",
+"The Charles Schwab Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SCT.L",
+"Softcat plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SCYR.MC",
+"Sacyr, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"SDF.AX",
+"Steadfast Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SDF.DE",
+"K+S Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SDLF.L",
+"Standard Life plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SDP.L",
+"Schroder AsiaPacific Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SDZ.SW",
+"Sandoz Group AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"SEB-A.ST",
+"Skandinaviska Enskilda Banken AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SEIT.L",
+"SDCL Efficiency Income Trust plc.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SEK.AX",
+"SEEK Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SEQI.L",
+"Sequoia Economic Infrastructure Income Fund Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SFR.AX",
+"Sandfire Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SGE.L",
+"The Sage Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SGH.AX",
+"SGH Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SGM.AX",
+"Sims Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SGO.PA",
+"Compagnie de Saint-Gobain S.A.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"SGP.AX",
+"Stockland",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SGRO.L",
+"SEGRO Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SHAW.L",
+"Shawbrook Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SHB-A.ST",
+"Svenska Handelsbanken AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SHC.L",
+"Shaftesbury Capital PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SHEL.L",
+"Shell plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SHELL.AS",
+"Shell plc",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"SHL.AX",
+"Sonic Healthcare Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SHL.DE",
+"Siemens Healthineers AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SHOP.TO",
+"Shopify Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"SHW",
+"The Sherwin-Williams Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SIE.DE",
+"Siemens Aktiengesellschaft",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SIG.AX",
+"Sigma Healthcare Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SIKA.SW",
+"Sika AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"SJM",
+"The J. M. Smucker Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SKA-B.ST",
+"Skanska AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SKF-B.ST",
+"AB SKF (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SKYD",
+"Skydance Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SLB",
+"SLB N.V.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SLF.TO",
+"Sun Life Financial Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"SLHN.SW",
+"Swiss Life Holding AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"SLR.MC",
+"Solaria Energía y Medio Ambiente, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"SMCI",
+"Super Micro Computer, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SMIN.L",
+"Smiths Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SMR.AX",
+"Stanmore Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SMT.L",
+"Scottish Mortgage Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SMWH.L",
+"WH Smith PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SN",
+"SharkNinja, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SN.L",
+"Smith & Nephew plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SNA",
+"Snap-on Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SNDK",
+"Sandisk Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SNPS",
+"Synopsys, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SNZ.AX",
+"Summerset Group Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SO",
+"The Southern Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SOF.BR",
+"Sofina Société Anonyme",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"SOI.L",
+"Schroder Oriental Income Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SOL.AX",
+"Washington H. Soul Pattinson and Company Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SOLB.BR",
+"Solvay SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"SOLV",
+"Solventum Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SPG",
+"Simon Property Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SPGI",
+"S&P Global Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SPK.AX",
+"Spark New Zealand Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SPM.MI",
+"Saipem SpA",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"SPX.L",
+"Spirax Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SPY",
+"State Street SPDR S&P 500 ETF Trust",
+"NYSEArca",
+"ETF",
+"USD"
+],
+[
+"SRE",
+"Sempra",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SRE.L",
+"Sirius Real Estate Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SREN.SW",
+"Swiss Re AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"SRG.MI",
+"Snam S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"SRP.L",
+"Serco Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SSE.L",
+"SSE plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SSIT.L",
+"Seraphim Space Investment Trust Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SSPG.L",
+"SSP Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"STAN.L",
+"Standard Chartered PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"STB.OL",
+"Storebrand ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"STE",
+"STERIS plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"STERV.HE",
+"Stora Enso Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"STJ.L",
+"St. James's Place plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"STLAM.MI",
+"Stellantis N.V.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"STLAP.PA",
+"Stellantis N.V.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"STLD",
+"Steel Dynamics, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"STM.DE",
+"Stabilus SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"STMMI.MI",
+"STMicroelectronics N.V.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"STMPA.PA",
+"STMicroelectronics N.V.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"STO.AX",
+"Santos Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"STT",
+"State Street Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"STX",
+"Seagate Technology Holdings plc",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"STZ",
+"Constellation Brands, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SU.PA",
+"Schneider Electric S.E.",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"SU.TO",
+"Suncor Energy Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"SUBC.OL",
+"Subsea 7 S.A.",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"SUL.AX",
+"Super Retail Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SUN.AX",
+"Suncorp Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"SUPR.L",
+"Supermarket Income REIT plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SVS.L",
+"Savills plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SVT.L",
+"Severn Trent PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SW",
+"Smurfit Westrock Plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SWED-A.ST",
+"Swedbank AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"SWK",
+"Stanley Black & Decker, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SWKS",
+"Skyworks Solutions, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"SY1.DE",
+"Symrise AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"SYENS.BR",
+"Syensqo SA/NV",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"SYF",
+"Synchrony Financial",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SYK",
+"Stryker Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"SYNC.L",
+"Syncona Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"SYY",
+"Sysco Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"T",
+"AT&T Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"T.TO",
+"TELUS Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TAH.AX",
+"Tabcorp Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TATE.L",
+"Tate & Lyle plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TBCG.L",
+"TBC Bank Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TCAP.L",
+"TP ICAP Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TCL.AX",
+"Transurban Group",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TD.TO",
+"The Toronto-Dominion Bank",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TDG",
+"TransDigm Group Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TDY",
+"Teledyne Technologies Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TECK-B.TO",
+"Teck Resources Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TEF.MC",
+"Telefónica, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"TEG.DE",
+"TAG Immobilien AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"TEL",
+"TE Connectivity plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TEL.OL",
+"Telenor ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"TEL2-B.ST",
+"Tele2 AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"TELIA.ST",
+"Telia Company AB (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"TEM.L",
+"Templeton Emerging Mkts Invmt Tr TEMIT",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TEN.MI",
+"Tenaris S.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"TEP.L",
+"Telecom Plus Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TER",
+"Teradyne, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TFC",
+"Truist Financial Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TFIF.L",
+"TwentyFour Income Fund Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TGS.OL",
+"TGS ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"TGT",
+"Target Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"THG.L",
+"THG Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"THRL.L",
+"Target Healthcare REIT Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TIETO.HE",
+"Tieto Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"TIT.MI",
+"Telecom Italia S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"TJX",
+"The TJX Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TKA.DE",
+"thyssenkrupp AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"TKO",
+"TKO Group Holdings, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TLC.AX",
+"The Lottery Corporation Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TLS.AX",
+"Telstra Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TLT",
+"iShares 20+ Year Treasury Bond ETF",
+"NasdaqGM",
+"ETF",
+"USD"
+],
+[
+"TLX.AX",
+"Telix Pharmaceuticals Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TLX.DE",
+"Talanx AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"TMO",
+"Thermo Fisher Scientific Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TMPL.L",
+"Temple Bar Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TMUS",
+"T-Mobile US, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TMV.DE",
+"TeamViewer SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"TNE.AX",
+"Technology One Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TOM.OL",
+"Tomra Systems ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"TOU.TO",
+"Tourmaline Oil Corp.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TPG.AX",
+"TPG Telecom Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TPK.L",
+"Travis Perkins plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TPL",
+"Texas Pacific Land Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TPR",
+"Tapestry, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TPRO.MI",
+"Technoprobe S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"TRGP",
+"Targa Resources Corp.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TRI.TO",
+"Thomson Reuters Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TRIG.L",
+"The Renewables Infrastructure Group Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TRMB",
+"Trimble Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TRN.L",
+"Trainline plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TRN.MI",
+"Terna S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"TROW",
+"T. Rowe Price Group, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TRP.TO",
+"TC Energy Corporation",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"TRST.L",
+"Trustpilot Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TRV",
+"The Travelers Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TRY.L",
+"TR Property Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TRYG.CO",
+"Tryg A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"TSCO",
+"Tractor Supply Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TSCO.L",
+"Tesco PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TSLA",
+"Tesla, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TSN",
+"Tyson Foods, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TT",
+"Trane Technologies plc",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TTE.PA",
+"TotalEnergies SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"TTWO",
+"Take-Two Interactive Software, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TUA.AX",
+"Tuas Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TUI1.DE",
+"TUI AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"TW.L",
+"Taylor Wimpey plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"TWE.AX",
+"Treasury Wine Estates Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"TWLO",
+"Twilio Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TXN",
+"Texas Instruments Incorporated",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"TXT",
+"Textron Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TYL",
+"Tyler Technologies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"TYRES.HE",
+"Nokian Renkaat Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"U11.SI",
+"United Overseas Bank Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"U14.SI",
+"UOL Group Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"U96.SI",
+"Sembcorp Industries Ltd",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"UAL",
+"United Airlines Holdings, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"UBER",
+"Uber Technologies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UBSG.SW",
+"UBS Group AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"UCB.BR",
+"UCB SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"UCG.MI",
+"UniCredit S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"UDR",
+"UDR, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UEM.L",
+"Utilico Emerging Markets Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"UHS",
+"Universal Health Services, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UKW.L",
+"Greencoat UK Wind",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ULTA",
+"Ulta Beauty, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ULVR.L",
+"Unilever PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"UMG.AS",
+"Universal Music Group N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"UMI.BR",
+"Umicore SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"UNA.AS",
+"Unilever PLC",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"UNH",
+"UnitedHealth Group Incorporated",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UNI.MC",
+"Unicaja Banco, S.A.",
+"MCE",
+"EQUITY",
+"EUR"
+],
+[
+"UNI.MI",
+"Unipol Assicurazioni S.p.A.",
+"Milan",
+"EQUITY",
+"EUR"
+],
+[
+"UNP",
+"Union Pacific Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UPM.HE",
+"UPM-Kymmene Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"UPS",
+"United Parcel Service, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"URI",
+"United Rentals, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"URW.PA",
+"Unibail-Rodamco-Westfield SE",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"USA.L",
+"Baillie Gifford US Growth Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"USB",
+"U.S. Bancorp",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"UTDI.DE",
+"United Internet AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"UTG.L",
+"Unite Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"UU.L",
+"United Utilities Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"V",
+"Visa Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"V03.SI",
+"Venture Corporation Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"VALMT.HE",
+"Valmet Oyj",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"VAR.OL",
+"Vår Energi ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"VAU.AX",
+"Vault Minerals Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"VCT.L",
+"Victrex plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VCX.AX",
+"Vicinity Centres",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"VEA.AX",
+"Viva Energy Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"VEEV",
+"Veeva Systems Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VEIL.L",
+"Vietnam Enterprise Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VGN.AX",
+"Virgin Australia Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"VICI",
+"VICI Properties Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VIE.PA",
+"Veolia Environnement SA",
+"Paris",
+"EQUITY",
+"EUR"
+],
+[
+"VLO",
+"Valero Energy Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VLTO",
+"Veralto Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VLX.L",
+"Volex plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VMC",
+"Vulcan Materials Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VMRK",
+"AvalonBay Communities, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VNA.DE",
+"Vonovia SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"VNT.AX",
+"Ventia Services Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"VOD.L",
+"Vodafone Group Public Limited Company",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VOF.L",
+"VinaCapital Vietnam Opportunity Fund Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VOLV-B.ST",
+"AB Volvo (publ)",
+"Stockholm",
+"EQUITY",
+"SEK"
+],
+[
+"VOW3.DE",
+"Volkswagen AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"VRSK",
+"Verisk Analytics, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"VRSN",
+"VeriSign, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"VRT",
+"Vertiv Holdings Co",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VRTX",
+"Vertex Pharmaceuticals Incorporated",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"VST",
+"Vistra Corp.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VSVS.L",
+"Vesuvius plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VTR",
+"Ventas, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VTRS",
+"Viatris Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"VTY.L",
+"Vistry Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"VWS.CO",
+"Vestas Wind Systems A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"VYLR",
+"Vylor Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"VZ",
+"Verizon Communications Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WAB",
+"Westinghouse Air Brake Technologies Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WAF.AX",
+"West African Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WAF.DE",
+"Siltronic AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"WAM.AX",
+"WAM Capital Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WAT",
+"Waters Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WAWI.OL",
+"Wallenius Wilhelmsen ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"WBC.AX",
+"Westpac Banking Corporation",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WCH.DE",
+"Wacker Chemie AG",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"WCN.TO",
+"Waste Connections, Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"WDAY",
+"Workday, Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"WDC",
+"Western Digital Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"WDP.BR",
+"Warehouses De Pauw SA",
+"Brussels",
+"EQUITY",
+"EUR"
+],
+[
+"WDS.AX",
+"Woodside Energy Group Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WEC",
+"WEC Energy Group, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WEIR.L",
+"Weir PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WELL",
+"Welltower Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WES.AX",
+"Wesfarmers Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WFC",
+"Wells Fargo & Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WGX.AX",
+"Westgold Resources Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WHC.AX",
+"Whitehaven Coal Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WIX.L",
+"Wickes Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WIZZ.L",
+"Wizz Air Holdings Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WKL.AS",
+"Wolters Kluwer N.V.",
+"Amsterdam",
+"EQUITY",
+"EUR"
+],
+[
+"WKP.L",
+"Workspace Group Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WLE.AX",
+"WAM Leaders Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WM",
+"Waste Management, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WMB",
+"The Williams Companies, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WMT",
+"Walmart Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"WN.TO",
+"George Weston Limited",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"WOR.AX",
+"Worley Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WOSG.L",
+"Watches of Switzerland Group PLC",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WOW.AX",
+"Woolworths Group Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WPM.TO",
+"Wheaton Precious Metals Corp.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"WPP.L",
+"WPP plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WRB",
+"W. R. Berkley Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WRT1V.HE",
+"Wärtsilä Oyj Abp",
+"Helsinki",
+"EQUITY",
+"EUR"
+],
+[
+"WSM",
+"Williams-Sonoma, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WSP.TO",
+"WSP Global Inc.",
+"Toronto",
+"EQUITY",
+"CAD"
+],
+[
+"WST",
+"West Pharmaceutical Services, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WTB.L",
+"Whitbread plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WTC.AX",
+"WiseTech Global Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"WTW",
+"Willis Towers Watson Public Limited Company",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"WWH.L",
+"Worldwide Healthcare Ord",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"WY",
+"Weyerhaeuser Company",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"WYNN",
+"Wynn Resorts, Limited",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"XEL",
+"Xcel Energy Inc.",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"XOM",
+"ExxonMobil Holdings Corporation",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"XPP.L",
+"XP Power Limited",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"XPS.L",
+"XPS Pensions Group plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"XRO.AX",
+"Xero Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"XYL",
+"Xylem Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"XYZ",
+"Block, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"Y92.SI",
+"Thai Beverage Public Company Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"YAL.AX",
+"Yancoal Australia Ltd",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"YAR.OL",
+"Yara International ASA",
+"Oslo",
+"EQUITY",
+"NOK"
+],
+[
+"YNGA.L",
+"Young & Co.'s Brewery, P.L.C.",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"YUM",
+"Yum! Brands, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"Z74.SI",
+"Singapore Telecommunications Limited",
+"SES",
+"EQUITY",
+"SGD"
+],
+[
+"ZAL.DE",
+"Zalando SE",
+"XETRA",
+"EQUITY",
+"EUR"
+],
+[
+"ZBH",
+"Zimmer Biomet Holdings, Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ZBRA",
+"Zebra Technologies Corporation",
+"NasdaqGS",
+"EQUITY",
+"USD"
+],
+[
+"ZEAL.CO",
+"Zealand Pharma A/S",
+"Copenhagen",
+"EQUITY",
+"DKK"
+],
+[
+"ZIG.L",
+"Zigup Plc",
+"LSE",
+"EQUITY",
+"GBP"
+],
+[
+"ZIM.AX",
+"Zimplats Holdings Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ZIP.AX",
+"Zip Co Limited",
+"ASX",
+"EQUITY",
+"AUD"
+],
+[
+"ZTS",
+"Zoetis Inc.",
+"NYSE",
+"EQUITY",
+"USD"
+],
+[
+"ZURN.SW",
+"Zurich Insurance Group AG",
+"Swiss",
+"EQUITY",
+"CHF"
+],
+[
+"^AEX",
+"AEX-Index",
+"Amsterdam",
+"INDEX",
+"EUR"
+],
+[
+"^DJI",
+"Dow Jones Industrial Average",
+"DJI",
+"INDEX",
+"USD"
+],
+[
+"^FCHI",
+"CAC 40",
+"Paris",
+"INDEX",
+"EUR"
+],
+[
+"^FTSE",
+"FTSE 100",
+"FTSE Index",
+"INDEX",
+"GBP"
+],
+[
+"^GDAXI",
+"DAX P",
+"XETRA",
+"INDEX",
+"EUR"
+],
+[
+"^GSPC",
+"S&P 500",
+"SNP",
+"INDEX",
+"USD"
+],
+[
+"^HSI",
+"HANG SENG INDEX",
+"HKSE",
+"INDEX",
+"HKD"
+],
+[
+"^IBEX",
+"IBEX 35",
+"MCE",
+"INDEX",
+"EUR"
+],
+[
+"^IXIC",
+"NASDAQ Composite",
+"Nasdaq GIDS",
+"INDEX",
+"USD"
+],
+[
+"^N225",
+"Nikkei 225",
+"Osaka",
+"INDEX",
+"JPY"
+],
+[
+"^NDX",
+"NASDAQ-100",
+"Nasdaq GIDS",
+"INDEX",
+"USD"
+],
+[
+"^RUT",
+" Russell 2000 Index",
+"Chicago Options",
+"INDEX",
+"USD"
+],
+[
+"^SSMI",
+"SMI PR",
+"Swiss",
+"INDEX",
+"CHF"
+],
+[
+"^STOXX",
+"STXE 600 I",
+"Zurich",
+"INDEX",
+"EUR"
+],
+[
+"^VIX",
+"CBOE Volatility Index",
+"Cboe Indices",
+"INDEX",
+"USD"
+]
+]
+}

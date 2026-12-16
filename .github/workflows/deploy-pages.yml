@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuilds the market-data snapshot (scripts/snapshot.ts) once per weekday,
+  # at 22:17 UTC: after the US close, with Europe and Asia already closed.
+  schedule:
+    - cron: '17 22 * * 1-5'
 
 permissions:
   contents: read
@@ -19,15 +23,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Gives the URL the site is served from, so the snapshot step can carry
+      # yesterday's files forward for anything that fails today.
+      - id: pages
+        uses: actions/configure-pages@v5
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      # A scheduled run changes data, not code, so it skips the test suite.
       - run: npm test
+        if: github.event_name != 'schedule'
       - run: npm run build
         env:
           GITHUB_PAGES: '1'
+      # Fetches end-of-day bars and rate fixings server-side, where CORS does
+      # not apply, and writes them into the site (see src/services/snapshot.ts).
+      # On a scheduled run a failure stops the deploy, so the site keeps the
+      # snapshot it has. On a code push a failure must not block the code: the
+      # app then falls back to live fetches for whatever is missing.
+      - name: Market-data snapshot
+        run: npm run snapshot -- dist/snapshot --previous "${{ steps.pages.outputs.base_url }}/snapshot/"
+        continue-on-error: ${{ github.event_name != 'schedule' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

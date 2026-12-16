@@ -13,6 +13,7 @@
  * into `buildRealizedSurface`, exactly like the close-only path did.
  */
 import { fetchDailyChart } from './ohlcFetch';
+import { chartSourceLabel } from './spotFetch';
 import { yangZhangVar } from '../model/volEstimators';
 import { dailyReturnMoments, realizedTermStructure } from '../model/realizedSurface';
 import { garchTermStructure } from '../model/garch';
@@ -54,7 +55,7 @@ const MIN_BARS_FOR_GARCH = 90;
 const MIN_BARS = 30;
 
 export async function fetchRealizedVolStats(yahooSymbol: string): Promise<RealizedVolStatsResult> {
-  const { bars, payload } = await fetchDailyChart(yahooSymbol);
+  const { bars, payload, fetched } = await fetchDailyChart(yahooSymbol);
   if (bars.length < MIN_BARS) {
     throw new Error(`Only ${bars.length} OHLC bars for "${yahooSymbol}", not enough for a vol estimate`);
   }
@@ -75,7 +76,7 @@ export async function fetchRealizedVolStats(yahooSymbol: string): Promise<Realiz
       excessKurtDaily,
       vol: terms[terms.length - 1].vol,
       days: logReturns.length,
-      source: 'yahoo OHLC (trailing windows: too few bars for GARCH)',
+      source: chartSourceLabel('yahoo OHLC (trailing windows: too few bars for GARCH)', fetched),
       modelLabel: 'close-to-close (trailing windows)',
       payload,
     };
@@ -98,7 +99,7 @@ export async function fetchRealizedVolStats(yahooSymbol: string): Promise<Realiz
     excessKurtDaily,
     vol: usableTerms[usableTerms.length - 1].vol,
     days: logReturns.length,
-    source: 'yahoo OHLC realized',
+    source: chartSourceLabel('yahoo OHLC realized', fetched),
     // NOT "flat". The unconverged branch reverts the short-term EWMA level
     // toward the Yang-Zhang anchor passed above as `targetVar`, so a shocked
     // short vol decays over the term rather than being held out to a year.
